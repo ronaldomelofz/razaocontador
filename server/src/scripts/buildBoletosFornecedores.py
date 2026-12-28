@@ -38,7 +38,7 @@ BANK_SHORT = {
 NON_SUPPLIER = re.compile(
     r"ALELO|EQUATORIAL|VIRTEX|ALTERDATA|HOME CONTABILIDADE|IMOVEIS VENEZA|"
     r"LUIZ CARLOS|BANCO DO BRASIL S/A|BANCO INTER SA|TELECOM|G3 TELECOM|"
-    r"RECEITA FEDERAL|AGUAS DE TERESINA|TIM S/A|FGTS|GOV PI|DARF|"
+    r"RECEITA FEDERAL|AGUAS (?:DE )?TERESINA|TIM S/A|FGTS|GOV PI|DARF|"
     r"ROGERIO SILVA|RONALDO LEAO|PRO-LABORE|PENSAO|ALLIANZ|SEGUROS",
     re.I,
 )
@@ -153,7 +153,7 @@ def detect_forma(desc):
         return "pix"
     if "boleto" in d or "titulo" in d or "título" in d:
         return "boleto"
-    if "pagto conta" in d or "pgto conta" in d or "pagamento conta" in d:
+    if "pagto conta" in d or "pgto conta" in d or "pagamento conta" in d or d.startswith("pagamentos aguas"):
         return "conta_consumo"
     if "imposto" in d or "arrec" in d or re.match(r"pagamentos\s+(sefaz|receita fed|cef matriz)", d):
         return "imposto"
@@ -194,7 +194,7 @@ def is_diverse_payment(entry):
         r"pagamento de boleto|pagamento de titulos?|sispag|"
         r"pix\s*-?\s*enviado|pix enviado|"
         r"pagto conta|pgto conta|impostos\s+gov|arrec\s+icms|pagamento de impostos|"
-        r"^pagamentos\s+(sefaz|receita fed|cef matriz)",
+        r"^pagamentos\s+(sefaz|receita fed|cef matriz|aguas)",
         dl,
     ):
         return True
@@ -562,6 +562,29 @@ def parse_bb_comprovantes(pdf_path):
                 }
             )
             continue
+        # Convênio (água, telefone, DARF): "Convenio  NOME ... Data do pagamento ... Valor Total"
+        conv = re.search(r"^Convenio\s+(.+)", t, re.M)
+        conv_val = re.search(r"^Valor Total\s+([\d.]+,\d{2})", t, re.M)
+        if conv and conv_val:
+            dt = re.search(r"^Data do pagamento\s+(\d{2}/\d{2}/\d{4})", t, re.M)
+            aut = re.search(r"AUTENTICACAO SISBB:\s*([0-9A-F.]+)", t)
+            valor = parse_br(conv_val.group(1))
+            pages.append(
+                {
+                    "page": i + 1,
+                    "page_index": i,
+                    "beneficiario": conv.group(1).strip(),
+                    "data_pagamento": parse_date_br(dt.group(1)) if dt else None,
+                    "valor_documento": valor,
+                    "valor_cobrado": valor,
+                    "juros_multa": 0.0,
+                    "autenticacao": aut.group(1) if aut else None,
+                    "agencia": "3219-0",
+                    "conta": "847-8",
+                    "is_pix": False,
+                }
+            )
+            continue
         is_pix = "Comprovante Pix" in t
         is_pay = "COMPROVANTE DE PAGAMENTO" in t or is_pix
         if not is_pay:
@@ -575,7 +598,7 @@ def parse_bb_comprovantes(pdf_path):
         dt_pag = re.search(r"DATA DO PAGAMENTO\s+(\d{2}/\d{2}/\d{4})", t)
         if not dt_pag and is_pix:
             dt_pag = re.search(r"DATA:\s+(\d{2}/\d{2}/\d{4})", t)
-        autent = re.search(r"NR\.AUTENTICACAO\s+([0-9A-F.]+)", t)
+        autent = re.search(r"(?:NR\.AUTENTICACAO|AUTENTICACAO SISBB:)\s+([0-9A-F.]+)", t)
         ag = re.search(r"AGENCIA:\s*([\d-]+)", t)
         cc = re.search(r"CONTA:\s*([\d-]+)", t)
         if is_pix:
@@ -674,8 +697,70 @@ def parse_itau_comprovantes(pdf_path):
     pages = []
     for i in range(len(doc)):
         t = doc[i].get_text("text")
-        is_boleto = "comprovante de pagamento de boleto" in t.lower()
-        is_pix = "comprovante de transferência" in t.lower() or "pix transferencia" in t.lower()
+        if "comprovante de pagamento de concession" in t.lower():
+            ben = re.search(r"dados da concession\S*\s+nome\s+(?:\d+\s*-\s*)?(.+)", t, re.I)
+            val = re.search(r"valor do documento\s+R\$\s*([\d.]+,\d{2})", t, re.I)
+            dt = re.search(r"efetuada em\s+(\d{2}/\d{2}/\d{4})", t, re.I)
+            aut = re.search(r"autentica\S+ digital Ita\S*\s+([0-9A-F]{20,})", t, re.I)
+            if val:
+                valor = parse_br(val.group(1))
+                pages.append(
+                    {
+                        "page": i + 1,
+                        "page_index": i,
+                        "beneficiario": ben.group(1).strip() if ben else "",
+                        "data_pagamento": parse_date_br(dt.group(1)) if dt else None,
+                        "valor_documento": valor,
+                        "valor_cobrado": valor,
+                        "juros_multa": 0.0,
+                        "autenticacao": aut.group(1) if aut else None,
+                        "agencia": "4826",
+                        "conta": "29660-2",
+                        "is_pix": False,
+                        "bank": "itau-29660-2",
+                    }
+                )
+            continue
+        tl = t.lower()
+        # DARF, tributo com código de barras (ICMS) e Pix por QR Code
+        if "comprovante de pagamento - darf" in tl or "pagamento com código de barras" in tl or "comprovante de pagamento qr code" in tl:
+            is_qr = "qr code" in tl
+            if "darf" in tl:
+                ben = "RECEITA FEDERAL - DARF"
+            elif is_qr:
+                m = re.search(r"nome do recebedor\s*\n(.+)", t, re.I)
+                ben = m.group(1).strip() if m else ""
+            else:
+                m = re.search(r"descrição\s*\n(.+)", t, re.I)
+                ben = m.group(1).strip() if m else ""
+            val = re.search(r"valor d[ao] (?:pagamento|transação)\s*\nR\$\s*([\d.]+,\d{2})", t, re.I)
+            dt = re.search(r"data do pagamento\s*\n(\d{2}/\d{2}/\d{4})", t, re.I) or re.search(
+                r"(?:efetuada|efetuado) em\s+(\d{2}/\d{2}/\d{4})", t, re.I
+            )
+            aut = re.search(r"autenticação digital Itaú:\s*\n?\s*([0-9A-F]{20,})", t, re.I) or re.search(
+                r"autenticação no comprovante\s*\n([0-9A-F]+)", t, re.I
+            )
+            if val:
+                valor = parse_br(val.group(1))
+                pages.append(
+                    {
+                        "page": i + 1,
+                        "page_index": i,
+                        "beneficiario": ben,
+                        "data_pagamento": parse_date_br(dt.group(1)) if dt else None,
+                        "valor_documento": valor,
+                        "valor_cobrado": valor,
+                        "juros_multa": 0.0,
+                        "autenticacao": aut.group(1) if aut else None,
+                        "agencia": "4826",
+                        "conta": "29660-2",
+                        "is_pix": is_qr,
+                        "bank": "itau-29660-2",
+                    }
+                )
+            continue
+        is_boleto = "comprovante de pagamento de boleto" in tl
+        is_pix = "comprovante de transferência" in tl or "pix transferencia" in tl
         if not is_boleto and not is_pix:
             continue
         if is_boleto:

@@ -115,6 +115,11 @@
     "type": "ativo"
   },
   {
+    "code": "1.01.03.01.02.0004",
+    "name": "Cielo",
+    "type": "ativo"
+  },
+  {
     "code": "1.01.04",
     "name": "OUTROS CREDITOS",
     "type": "ativo"

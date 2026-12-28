@@ -11304,7 +11304,7 @@ export const BOLETOS_FORNECEDORES_2026_09 = {
 };
 export const BOLETOS_FORNECEDORES_2026_10 = {
   "month": "2026-10",
-  "generatedAt": "2026-12-28T09:47:46",
+  "generatedAt": "2026-12-28T10:14:24",
   "sources": [
     "Extratos ledger-2026-10.json (todas as contas)",
     "Contas a Pagar Alterdata (quando disponível)",
@@ -11316,28 +11316,28 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
     "Juros/multa = valor cobrado − valor do documento (quando houver diferença)."
   ],
   "summary": {
-    "qtd_total": 74,
+    "qtd_total": 75,
     "qtd_fornecedor": 32,
     "qtd_conciliados": 0,
-    "qtd_sem_titulo": 66,
+    "qtd_sem_titulo": 67,
     "qtd_com_juros": 0,
-    "qtd_com_comprovante": 27,
+    "qtd_com_comprovante": 28,
     "qtd_pix": 15,
     "qtd_boleto": 43,
-    "total_original": 365748.39,
+    "total_original": 365921.39,
     "total_juros_multa": 0,
-    "total_pago_geral": 365748.39,
+    "total_pago_geral": 365921.39,
     "total_pago_fornecedor": 207344.02,
-    "qtd_outros": 42,
-    "total_pago_outros": 158404.37,
+    "qtd_outros": 43,
+    "total_pago_outros": 158577.37,
     "por_banco": {
       "Banco do Brasil": {
         "qtd": 22,
         "total": 111193.14
       },
       "Itaú 29660-2": {
-        "qtd": 52,
-        "total": 254555.25
+        "qtd": 53,
+        "total": 254728.25
       }
     },
     "por_forma": {
@@ -11349,19 +11349,19 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
         "qtd": 15,
         "total": 99429.57
       },
+      "conta_consumo": {
+        "qtd": 2,
+        "total": 371.81
+      },
       "imposto": {
         "qtd": 15,
         "total": 31453.08
-      },
-      "conta_consumo": {
-        "qtd": 1,
-        "total": 198.81
       }
     },
     "por_tipo": {
       "consumo": {
-        "qtd": 13,
-        "total": 27416.59
+        "qtd": 14,
+        "total": 27589.59
       },
       "fornecedor": {
         "qtd": 32,
@@ -11405,7 +11405,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21620,
+      "bank_id": 25087,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11436,7 +11436,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21622,
+      "bank_id": 25089,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11467,7 +11467,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21621,
+      "bank_id": 25088,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11498,7 +11498,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21703,
+      "bank_id": 25170,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11529,7 +11529,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21631,
+      "bank_id": 25098,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11560,7 +11560,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21628,
+      "bank_id": 25095,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11591,7 +11591,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21630,
+      "bank_id": 25097,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11622,7 +11622,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21629,
+      "bank_id": 25096,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11653,7 +11653,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21710,
+      "bank_id": 25177,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11665,6 +11665,37 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
         "file_name": "2026-10-02_ef7af500_PERFMAX-IND-E-COM-DE-COM.pdf",
         "page": 4,
         "autenticacao": "7490CDAF980CF053FC639674FAACBA503C1724F1",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
+    },
+    {
+      "data_pagamento": "2026-10-02",
+      "fornecedor": "PAGAMENTOS AGUAS TERESINA 27.157.474/0001-06",
+      "beneficiario_banco": "PAGAMENTOS AGUAS TERESINA 27.157.474/0001-06",
+      "titulo": null,
+      "vencimento": null,
+      "emissao": null,
+      "valor_original": 173.0,
+      "juros_multa": 0.0,
+      "valor_total": 173.0,
+      "status": "sem_titulo",
+      "tipo": "consumo",
+      "forma": "conta_consumo",
+      "match_score": 0,
+      "fonte_titulo": null,
+      "bank_id": 25176,
+      "bank_account_id": "itau-29660-2",
+      "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
+      "banco_curto": "Itaú 29660-2",
+      "bank_description": "PAGAMENTOS AGUAS TERESINA 27.157.474/0001-06",
+      "categoria": "Despesa consumo (água)",
+      "obs": "Consumo / aluguel / serviço",
+      "comprovante": {
+        "url": "/data/comprovantes/2026-10/2026-10-02_daa4d2ca_AGUAS-TERESINA.pdf",
+        "file_name": "2026-10-02_daa4d2ca_AGUAS-TERESINA.pdf",
+        "page": 5,
+        "autenticacao": "1A33BA4F45E2D3C3E8019C8D9383CDBA33430035",
         "agencia": "4826",
         "conta": "29660-2"
       }
@@ -11684,7 +11715,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21635,
+      "bank_id": 25102,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11715,7 +11746,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21636,
+      "bank_id": 25103,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11746,7 +11777,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21716,
+      "bank_id": 25183,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11777,7 +11808,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21717,
+      "bank_id": 25184,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11801,7 +11832,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21715,
+      "bank_id": 25182,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11832,7 +11863,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21718,
+      "bank_id": 25185,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11863,7 +11894,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21639,
+      "bank_id": 25106,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11894,7 +11925,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21640,
+      "bank_id": 25107,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11925,7 +11956,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21741,
+      "bank_id": 25208,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -11949,7 +11980,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21654,
+      "bank_id": 25121,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -11980,12 +12011,12 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21655,
+      "bank_id": 25122,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pix - Enviado 13/10 18:26 MUNDO DIGITAL",
-      "categoria": "Não classificado ⚠️",
+      "categoria": "Certificado digital",
       "obs": "PIX enviado",
       "comprovante": {
         "url": "/data/comprovantes/2026-10/2026-10-13_2053a409_MUNDO-DIGITAL.pdf",
@@ -12011,7 +12042,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21653,
+      "bank_id": 25120,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -12042,7 +12073,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21762,
+      "bank_id": 25229,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12066,7 +12097,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21759,
+      "bank_id": 25226,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12090,7 +12121,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21758,
+      "bank_id": 25225,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12114,7 +12145,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21755,
+      "bank_id": 25222,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12138,7 +12169,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21761,
+      "bank_id": 25228,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12162,7 +12193,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21760,
+      "bank_id": 25227,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12186,7 +12217,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21757,
+      "bank_id": 25224,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12210,7 +12241,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21756,
+      "bank_id": 25223,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12234,7 +12265,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21778,
+      "bank_id": 25245,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12258,7 +12289,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21772,
+      "bank_id": 25239,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12282,7 +12313,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21775,
+      "bank_id": 25242,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12306,7 +12337,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21771,
+      "bank_id": 25238,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12330,7 +12361,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21774,
+      "bank_id": 25241,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12354,7 +12385,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21770,
+      "bank_id": 25237,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12378,7 +12409,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21767,
+      "bank_id": 25234,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12402,7 +12433,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21777,
+      "bank_id": 25244,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12426,7 +12457,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21776,
+      "bank_id": 25243,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12450,7 +12481,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21779,
+      "bank_id": 25246,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12474,7 +12505,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21773,
+      "bank_id": 25240,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12498,7 +12529,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21769,
+      "bank_id": 25236,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12522,7 +12553,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21768,
+      "bank_id": 25235,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12546,7 +12577,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21658,
+      "bank_id": 25125,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -12577,7 +12608,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21664,
+      "bank_id": 25131,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -12608,7 +12639,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21800,
+      "bank_id": 25267,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12632,7 +12663,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21799,
+      "bank_id": 25266,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12656,7 +12687,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21668,
+      "bank_id": 25135,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -12687,7 +12718,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21804,
+      "bank_id": 25271,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12711,7 +12742,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21806,
+      "bank_id": 25273,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12735,7 +12766,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21805,
+      "bank_id": 25272,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12759,7 +12790,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21807,
+      "bank_id": 25274,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12783,7 +12814,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21808,
+      "bank_id": 25275,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12807,7 +12838,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21674,
+      "bank_id": 25141,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -12838,7 +12869,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21829,
+      "bank_id": 25296,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12862,7 +12893,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21677,
+      "bank_id": 25144,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -12893,7 +12924,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21834,
+      "bank_id": 25301,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12917,7 +12948,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21835,
+      "bank_id": 25302,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12941,7 +12972,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21836,
+      "bank_id": 25303,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12965,7 +12996,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21840,
+      "bank_id": 25307,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -12989,7 +13020,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21841,
+      "bank_id": 25308,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13013,7 +13044,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21684,
+      "bank_id": 25151,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -13044,7 +13075,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21857,
+      "bank_id": 25324,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13068,7 +13099,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21856,
+      "bank_id": 25323,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13092,7 +13123,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21858,
+      "bank_id": 25325,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13116,7 +13147,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21860,
+      "bank_id": 25327,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13140,7 +13171,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21859,
+      "bank_id": 25326,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13164,7 +13195,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21867,
+      "bank_id": 25334,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13188,7 +13219,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21866,
+      "bank_id": 25333,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13212,7 +13243,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21690,
+      "bank_id": 25157,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -13243,7 +13274,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "conta_consumo",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21689,
+      "bank_id": 25156,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -13274,7 +13305,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21872,
+      "bank_id": 25339,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13298,7 +13329,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21871,
+      "bank_id": 25338,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13322,7 +13353,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21876,
+      "bank_id": 25343,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13346,7 +13377,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 21877,
+      "bank_id": 25344,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
@@ -13359,7 +13390,7 @@ export const BOLETOS_FORNECEDORES_2026_10 = {
 };
 export const BOLETOS_FORNECEDORES_2026_11 = {
   "month": "2026-11",
-  "generatedAt": "2026-12-28T09:42:52",
+  "generatedAt": "2026-12-28T11:58:00",
   "sources": [
     "Extratos ledger-2026-11.json (todas as contas)",
     "Contas a Pagar Alterdata (quando disponível)",
@@ -13376,7 +13407,7 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
     "qtd_conciliados": 0,
     "qtd_sem_titulo": 47,
     "qtd_com_juros": 0,
-    "qtd_com_comprovante": 2,
+    "qtd_com_comprovante": 51,
     "qtd_pix": 5,
     "qtd_boleto": 35,
     "total_original": 230645.44,
@@ -13456,14 +13487,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18755,
+      "bank_id": 25690,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pix - Enviado 03/11 12:04 MADEPINUS",
       "categoria": "Transferência entre contas próprias",
       "obs": "Transferência entre contas próprias / mesma empresa",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-03_1b1871cd_MADEPINUS.pdf",
+        "file_name": "2026-11-03_1b1871cd_MADEPINUS.pdf",
+        "page": 1,
+        "autenticacao": "5.E71.B71.5FA.62B.7CC",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-03",
@@ -13480,14 +13518,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18820,
+      "bank_id": 25755,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO BANCO DO BRASIL S.A . BRASILIA.DF 00.000.000/0452-92",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-03_e7348fd7_BANCO-DO-BRASIL-S-A-BRAS.pdf",
+        "file_name": "2026-11-03_e7348fd7_BANCO-DO-BRASIL-S-A-BRAS.pdf",
+        "page": 38,
+        "autenticacao": "8D6D08F986EC0DE940C8B918A621BF390900D0FC",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-03",
@@ -13504,14 +13549,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18825,
+      "bank_id": 25760,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO INDUSTRIA QUIMICA UNA LTDA 60.600.152/0001-57",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-03_40f9b979_INDUSTRIA-QUIMICA-UNA-LT.pdf",
+        "file_name": "2026-11-03_40f9b979_INDUSTRIA-QUIMICA-UNA-LT.pdf",
+        "page": 41,
+        "autenticacao": "2389B11FE14E8F8A35F44203592E4C0CA0B5EA0D",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-03",
@@ -13528,14 +13580,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18823,
+      "bank_id": 25758,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO KITSUL COMPONENTES PARA MOVEIS LTDA KITSUL  COMPONENTES PARA MOVEIS LTDA 06.176.367/0001-47",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-03_78f8d48d_KITSUL-COMPONENTES-PARA-.pdf",
+        "file_name": "2026-11-03_78f8d48d_KITSUL-COMPONENTES-PARA-.pdf",
+        "page": 42,
+        "autenticacao": "30880E343FE386E22E1850336AF534088289987A",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-03",
@@ -13552,14 +13611,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18824,
+      "bank_id": 25759,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO RENDICOLLA COMERCIO EXPORTACAO 07.526.617/0001-94",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-03_3586ec8e_RENDICOLLA-COMERCIO-EXPO.pdf",
+        "file_name": "2026-11-03_3586ec8e_RENDICOLLA-COMERCIO-EXPO.pdf",
+        "page": 39,
+        "autenticacao": "FDB4C9D7676DAB35299C8DF2333F8418DD1F3D25",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-03",
@@ -13576,14 +13642,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18822,
+      "bank_id": 25757,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO TABONE INDUSTRIA E COMERCIO DE PLASTICOS 90.102.609/0001-64",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-03_e64affc2_TABONE-INDUSTRIA-E-COMER.pdf",
+        "file_name": "2026-11-03_e64affc2_TABONE-INDUSTRIA-E-COMER.pdf",
+        "page": 40,
+        "autenticacao": "24502364B75939FFCC60FB303921BE19C66ECA1D",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-04",
@@ -13600,14 +13673,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18758,
+      "bank_id": 25693,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pagamento de Boleto EQUATORIAL PIAUI DISTRIBUIDORA",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-04_36709582_EQUATORIAL-PIAUI-DISTRIB.pdf",
+        "file_name": "2026-11-04_36709582_EQUATORIAL-PIAUI-DISTRIB.pdf",
+        "page": 2,
+        "autenticacao": "E.7E7.BA1.428.C3C.9E8",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-05",
@@ -13624,14 +13704,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18760,
+      "bank_id": 25695,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pagamento de Impostos RFB-DARF CODIGO DE BARRAS",
       "categoria": "Pagamento DARF (INSS/IRRF)",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-05_7441bd7c_RFB-DARF-CODIGO-DE-BARRA.pdf",
+        "file_name": "2026-11-05_7441bd7c_RFB-DARF-CODIGO-DE-BARRA.pdf",
+        "page": 3,
+        "autenticacao": "0.996.CB1.DB5.676.494",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-05",
@@ -13648,14 +13735,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18835,
+      "bank_id": 25770,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO HOME CONTABILIDADE LTDA 58.443.679/0001-73",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-05_9388fb57_HOME-CONTABILIDADE-LTDA.pdf",
+        "file_name": "2026-11-05_9388fb57_HOME-CONTABILIDADE-LTDA.pdf",
+        "page": 35,
+        "autenticacao": "9C40AEC0731182DCDDA15954691F35C0CE96F7AA",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-05",
@@ -13672,14 +13766,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18833,
+      "bank_id": 25768,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO IMOVEIS VENEZA LTDA 07.400.428/0001-70",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-05_531f33a4_IMOVEIS-VENEZA-LTDA.pdf",
+        "file_name": "2026-11-05_531f33a4_IMOVEIS-VENEZA-LTDA.pdf",
+        "page": 34,
+        "autenticacao": "1EBE4676719DE33A793E32BF64B97BC1FB4C2763",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-05",
@@ -13696,14 +13797,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18834,
+      "bank_id": 25769,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO JJI COMERCIO ATACADISTA LTDA 31.765.157/0001-31",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-05_54d595fa_JJI-COMERCIO-ATACADISTA-.pdf",
+        "file_name": "2026-11-05_54d595fa_JJI-COMERCIO-ATACADISTA-.pdf",
+        "page": 36,
+        "autenticacao": "262A96780A319AA411AF71EA7B536387FDC8F452",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-09",
@@ -13720,14 +13828,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18766,
+      "bank_id": 25701,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pix - Enviado 09/11 08:04 VIVIANE RODRIGUES LEAO",
       "categoria": "Pensão alimentícia — desconto folha funcionário Ronaldo Leão",
       "obs": "PIX / pagamento a pessoa física (sócio/folha)",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-09_0ee17d9a_VIVIANE-R-LEAO.pdf",
+        "file_name": "2026-11-09_0ee17d9a_VIVIANE-R-LEAO.pdf",
+        "page": 4,
+        "autenticacao": "A.154.87C.10F.BC2.DB8",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-09",
@@ -13744,14 +13859,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18767,
+      "bank_id": 25702,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pix - Enviado 09/11 17:56 MADEPINUS",
       "categoria": "Transferência entre contas próprias",
       "obs": "Transferência entre contas próprias / mesma empresa",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-09_d423afa3_MADEPINUS.pdf",
+        "file_name": "2026-11-09_d423afa3_MADEPINUS.pdf",
+        "page": 5,
+        "autenticacao": "5.B26.8D0.1A6.0F2.8F5",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-09",
@@ -13768,14 +13890,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18842,
+      "bank_id": 25777,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S.A. 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-09_ec9a3fef_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-09_ec9a3fef_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 32,
+        "autenticacao": "D03A98B5A8215A10310070F9B8B867F41B66929E",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-09",
@@ -13792,14 +13921,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18843,
+      "bank_id": 25778,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S.A. 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-09_3a631618_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-09_3a631618_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 30,
+        "autenticacao": "589808B03827CFA5EBF9E23D8D48A81EE5D46EAA",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-10",
@@ -13816,14 +13952,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "conta_consumo",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18771,
+      "bank_id": 25706,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pgto conta água AGUAS DE TERESINA",
       "categoria": "Despesa consumo (água)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-10_b9a2c33c_AGUAS-DE-TERESINA.pdf",
+        "file_name": "2026-11-10_b9a2c33c_AGUAS-DE-TERESINA.pdf",
+        "page": 6,
+        "autenticacao": "4.0EE.A0A.4F6.C14.ED5",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-10",
@@ -13840,14 +13983,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18856,
+      "bank_id": 25791,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO INDUSTRIA QUIMICA UNA LTDA 60.600.152/0001-57",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-10_a59d3bde_INDUSTRIA-QUIMICA-UNA-LT.pdf",
+        "file_name": "2026-11-10_a59d3bde_INDUSTRIA-QUIMICA-UNA-LT.pdf",
+        "page": 29,
+        "autenticacao": "3EE5EC85446D41431FCD209D4F8994AEDFD0C257",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-11",
@@ -13864,14 +14014,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18776,
+      "bank_id": 25711,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pagamento de Boleto ROMETAL COMP P MOVEIS LTDA",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-11_89414c63_ROMETAL-COMP-P-MOVEIS-LT.pdf",
+        "file_name": "2026-11-11_89414c63_ROMETAL-COMP-P-MOVEIS-LT.pdf",
+        "page": 8,
+        "autenticacao": "0.51C.531.537.C84.244",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -13888,14 +14045,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18785,
+      "bank_id": 25720,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pix - Enviado 16/11 12:29 MADEPINUS",
       "categoria": "Transferência entre contas próprias",
       "obs": "Transferência entre contas próprias / mesma empresa",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_1af057d9_MADEPINUS.pdf",
+        "file_name": "2026-11-16_1af057d9_MADEPINUS.pdf",
+        "page": 10,
+        "autenticacao": "8.9F3.F8F.41F.38A.E09",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -13912,14 +14076,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18784,
+      "bank_id": 25719,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pagamento de Boleto VIRTEX TELECOM",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_50d95976_VIRTEX-TELECOM.pdf",
+        "file_name": "2026-11-16_50d95976_VIRTEX-TELECOM.pdf",
+        "page": 9,
+        "autenticacao": "9.278.F8F.0AB.DFD.D9E",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -13936,14 +14107,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18873,
+      "bank_id": 25808,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S.A. 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_c14a3a59_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-16_c14a3a59_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 20,
+        "autenticacao": "CC8395D7F4D8D84D41A4A82DED8C2773041AE995",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -13960,14 +14138,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18872,
+      "bank_id": 25807,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S.A. 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_58713ab7_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-16_58713ab7_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 19,
+        "autenticacao": "7525477E1F643120123A6E9DD3905C97E4E5E15E",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -13984,14 +14169,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18871,
+      "bank_id": 25806,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S.A. 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_bc840463_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-16_bc840463_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 18,
+        "autenticacao": "DD1D365F752AC29165ADC063ECF70160B728C64C",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -14008,14 +14200,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18878,
+      "bank_id": 25813,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS SEFAZ PIAUI-ICMS 06.553.481/0001-49",
       "categoria": "Pagamento ICMS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_52fe6222_SEFAZ-PI-ICMS.pdf",
+        "file_name": "2026-11-16_52fe6222_SEFAZ-PI-ICMS.pdf",
+        "page": 27,
+        "autenticacao": "64CFD006592C7263B7F6095EB80703F73E7ACDE9",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -14032,14 +14231,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18876,
+      "bank_id": 25811,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS SEFAZ PIAUI-ICMS 06.553.481/0001-49",
       "categoria": "Pagamento ICMS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_3546eae2_SEFAZ-PI-ICMS.pdf",
+        "file_name": "2026-11-16_3546eae2_SEFAZ-PI-ICMS.pdf",
+        "page": 26,
+        "autenticacao": "3633D2C236790744206BF1C1F0FDEA22AC33CDE2",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -14056,14 +14262,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18879,
+      "bank_id": 25814,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS SEFAZ PIAUI-ICMS 06.553.481/0001-49",
       "categoria": "Pagamento ICMS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_e4c169ca_SEFAZ-PI-ICMS.pdf",
+        "file_name": "2026-11-16_e4c169ca_SEFAZ-PI-ICMS.pdf",
+        "page": 25,
+        "autenticacao": "5D7D60A9B96031928789ABE53499A01193CCAB40",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -14080,14 +14293,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18877,
+      "bank_id": 25812,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS SEFAZ PIAUI-ICMS 06.553.481/0001-49",
       "categoria": "Pagamento ICMS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_003ce2c7_SEFAZ-PI-ICMS.pdf",
+        "file_name": "2026-11-16_003ce2c7_SEFAZ-PI-ICMS.pdf",
+        "page": 24,
+        "autenticacao": "3D8663084153E6B7F41D6FBA6EE0DCB44E84FFEF",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -14104,14 +14324,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18875,
+      "bank_id": 25810,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS SEFAZ PIAUI-ICMS 06.553.481/0001-49",
       "categoria": "Pagamento ICMS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_0a998d5c_SEFAZ-PI-ICMS.pdf",
+        "file_name": "2026-11-16_0a998d5c_SEFAZ-PI-ICMS.pdf",
+        "page": 23,
+        "autenticacao": "D61CE2F98C08911FFD6B4747D815C25EAC185949",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-16",
@@ -14128,14 +14355,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18874,
+      "bank_id": 25809,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS SEFAZ PIAUI-ICMS 06.553.481/0001-49",
       "categoria": "Pagamento ICMS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-16_7481b8e8_SEFAZ-PI-ICMS.pdf",
+        "file_name": "2026-11-16_7481b8e8_SEFAZ-PI-ICMS.pdf",
+        "page": 22,
+        "autenticacao": "B3FED0B71B33AB7845210C06D0259B250771061D",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-17",
@@ -14152,14 +14386,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18889,
+      "bank_id": 25824,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO ALLIANZ SEGUROS S A 61.573.796/0001-66",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Pagamento de seguro",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-17_f9a67c4f_ALLIANZ-SEGUROS-S-A.pdf",
+        "file_name": "2026-11-17_f9a67c4f_ALLIANZ-SEGUROS-S-A.pdf",
+        "page": 17,
+        "autenticacao": "7EFEEEF5A11F8997EB90788471370CBC0A386DEC",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-18",
@@ -14176,14 +14417,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "pix",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18792,
+      "bank_id": 25727,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pix - Enviado 18/11 12:16 MADEPINUS",
       "categoria": "Transferência entre contas próprias",
       "obs": "Transferência entre contas próprias / mesma empresa",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-18_334a9399_MADEPINUS.pdf",
+        "file_name": "2026-11-18_334a9399_MADEPINUS.pdf",
+        "page": 11,
+        "autenticacao": "A.BCA.365.280.CF6.B55",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-19",
@@ -14200,14 +14448,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18900,
+      "bank_id": 25835,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO HD FERRAGENS PARA MOVEIS LTDA 05.509.961/0001-40",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-19_70c9594c_HD-FERRAGENS-PARA-MOVEIS.pdf",
+        "file_name": "2026-11-19_70c9594c_HD-FERRAGENS-PARA-MOVEIS.pdf",
+        "page": 13,
+        "autenticacao": "FD544DE1D55DBA0F680FC11531AA42A720085225",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-19",
@@ -14224,14 +14479,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18901,
+      "bank_id": 25836,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO HOME CONTABILIDADE LTDA 58.443.679/0001-73",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-19_eb036ceb_HOME-CONTABILIDADE-LTDA.pdf",
+        "file_name": "2026-11-19_eb036ceb_HOME-CONTABILIDADE-LTDA.pdf",
+        "page": 15,
+        "autenticacao": "073FCF2F6ED6FE1C7DAC7368915F1099390E4F14",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-19",
@@ -14248,14 +14510,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18899,
+      "bank_id": 25834,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO LUIZ CARLOS FERREIRA DA CONCEICAO TRANSPORTES 07.869.005/0001-02",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-19_3664e3c3_LUIZ-CARLOS-FERREIRA-DA-.pdf",
+        "file_name": "2026-11-19_3664e3c3_LUIZ-CARLOS-FERREIRA-DA-.pdf",
+        "page": 16,
+        "autenticacao": "734290E967CD71AB368E7B435068559EB0FF55D8",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-19",
@@ -14272,14 +14541,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18897,
+      "bank_id": 25832,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS CEF MATRIZ 00.360.305/0001-04",
       "categoria": "Pagamento FGTS",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-19_f03b1450_CEF-MATRIZ.pdf",
+        "file_name": "2026-11-19_f03b1450_CEF-MATRIZ.pdf",
+        "page": 14,
+        "autenticacao": "CE865C2D9481BB70308C174E49AE644CC82E6886",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-19",
@@ -14296,14 +14572,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "imposto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18896,
+      "bank_id": 25831,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "PAGAMENTOS RECEITA FED-DARF NUMERADO-CB 00.394.460/0058-87",
       "categoria": "Pagamento DARF (INSS/IRRF)",
       "obs": "Pagamento de imposto / obrigação fiscal",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-19_9240e5ad_RECEITA-FEDERAL-DARF.pdf",
+        "file_name": "2026-11-19_9240e5ad_RECEITA-FEDERAL-DARF.pdf",
+        "page": 12,
+        "autenticacao": "C00D865AE8B55E72FD5EEFE551E51CD7FACA28AE",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-23",
@@ -14320,14 +14603,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18904,
+      "bank_id": 25839,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S.A. 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-23_4b8988fd_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-23_4b8988fd_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 11,
+        "autenticacao": "C62997C84294F6A40C6AFCA846BA974D61540725",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-25",
@@ -14344,7 +14634,7 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "conta_consumo",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18802,
+      "bank_id": 25737,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -14352,9 +14642,9 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "categoria": "Despesa telefonia",
       "obs": "Consumo / aluguel / serviço",
       "comprovante": {
-        "url": "/data/comprovantes/2026-11/2026-11-25_01535a7f_TIM-S-A.pdf",
-        "file_name": "2026-11-25_01535a7f_TIM-S-A.pdf",
-        "page": 1,
+        "url": "/data/comprovantes/2026-11/2026-11-25_742d179a_TIM-S-A.pdf",
+        "file_name": "2026-11-25_742d179a_TIM-S-A.pdf",
+        "page": 12,
         "autenticacao": "0.E32.EFB.C8A.369.7AA",
         "agencia": "3219-0",
         "conta": "847-8"
@@ -14375,14 +14665,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18806,
+      "bank_id": 25741,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pagamento de Boleto ALTERDATA TEC.EM INFORMATICA",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_240f1fee_ALTERDATA-TEC-EM-INFORMA.pdf",
+        "file_name": "2026-11-26_240f1fee_ALTERDATA-TEC-EM-INFORMA.pdf",
+        "page": 14,
+        "autenticacao": "7.F99.13B.C9F.667.BE5",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14399,14 +14696,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18805,
+      "bank_id": 25740,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
       "bank_description": "Pagamento de Boleto LUIZ CARLOS FERREIRA DA CONCEI",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_618cbc77_LUIZ-CARLOS-FERREIRA-DA-.pdf",
+        "file_name": "2026-11-26_618cbc77_LUIZ-CARLOS-FERREIRA-DA-.pdf",
+        "page": 13,
+        "autenticacao": "D.FC6.DE8.05A.D61.0EB",
+        "agencia": "3219-0",
+        "conta": "847-8"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14423,14 +14727,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18927,
+      "bank_id": 25862,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO EQUATORIAL PIAUI DISTRIBUIDORA DE ENERGIA S.A. 06.840.748/0001-89",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_56c2c608_EQUATORIAL-PIAUI-DISTRIB.pdf",
+        "file_name": "2026-11-26_56c2c608_EQUATORIAL-PIAUI-DISTRIB.pdf",
+        "page": 6,
+        "autenticacao": "9DD16175D7C4F93B8062A47C1761ECF719B209A2",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14447,14 +14758,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18929,
+      "bank_id": 25864,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO EUCATEX INDUSTRIA E COMERCIO LTDA 14.675.270/0001-07",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_3ad50fdd_EUCATEX-INDUSTRIA-E-COME.pdf",
+        "file_name": "2026-11-26_3ad50fdd_EUCATEX-INDUSTRIA-E-COME.pdf",
+        "page": 3,
+        "autenticacao": "E3F17B26F33D6EFF724A548A517CFDD7DBE1B38B",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14471,14 +14789,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18931,
+      "bank_id": 25866,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO FAMCRED FUNDO DE INVESTIMENTO EM DIREITO 08.621.199/0001-87",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_0e387994_FAMCRED-FUNDO-DE-INVESTI.pdf",
+        "file_name": "2026-11-26_0e387994_FAMCRED-FUNDO-DE-INVESTI.pdf",
+        "page": 9,
+        "autenticacao": "D22500FC8BBE99F6249FBF01D04BAF773ABFD635",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14495,14 +14820,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18926,
+      "bank_id": 25861,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO HD FERRAGENS PARA MOVEIS LTDA 05.509.961/0001-40",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_01d3d12f_HD-FERRAGENS-PARA-MOVEIS.pdf",
+        "file_name": "2026-11-26_01d3d12f_HD-FERRAGENS-PARA-MOVEIS.pdf",
+        "page": 8,
+        "autenticacao": "5E2AB0652DDA5E4B2607BDA99E8A194993646ACC",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14519,14 +14851,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18930,
+      "bank_id": 25865,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO JJI COMERCIO ATACADISTA LTDA 31.765.157/0001-31",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_f46def12_JJI-COMERCIO-ATACADISTA-.pdf",
+        "file_name": "2026-11-26_f46def12_JJI-COMERCIO-ATACADISTA-.pdf",
+        "page": 5,
+        "autenticacao": "55282653220B31282F708CF1D972EF90AE028DD6",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14543,14 +14882,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18924,
+      "bank_id": 25859,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO LAGE E RENZETTI LTDA 04.932.792/0001-93",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_13d617e6_LAGE-E-RENZETTI-LTDA.pdf",
+        "file_name": "2026-11-26_13d617e6_LAGE-E-RENZETTI-LTDA.pdf",
+        "page": 7,
+        "autenticacao": "6FBDE74B15A5C8BD58F3363B4527B7C34250217A",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14567,14 +14913,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18928,
+      "bank_id": 25863,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S A 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_95acca5c_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-26_95acca5c_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 4,
+        "autenticacao": "D7FD30A4B1E8D8EA0BAE8993DF0911C22D3A6BA2",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14591,14 +14944,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18925,
+      "bank_id": 25860,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO PLACAS DO BRASIL S A 14.792.934/0001-18",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_5dac5114_PLACAS-DO-BRASIL-S-A.pdf",
+        "file_name": "2026-11-26_5dac5114_PLACAS-DO-BRASIL-S-A.pdf",
+        "page": 2,
+        "autenticacao": "6225C5A0EA165ED2709765BDB9780340FAFF8A1D",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-26",
@@ -14615,14 +14975,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18932,
+      "bank_id": 25867,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO ROMETAL COMP P MOVEIS LTDA 06.925.691/0001-10",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-26_7d3d7046_ROMETAL-COMP-P-MOVEIS-LT.pdf",
+        "file_name": "2026-11-26_7d3d7046_ROMETAL-COMP-P-MOVEIS-LT.pdf",
+        "page": 10,
+        "autenticacao": "D92B6AF6F67780DD04186E1A5CC4B652448B6FEC",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     },
     {
       "data_pagamento": "2026-11-30",
@@ -14639,7 +15006,7 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18811,
+      "bank_id": 25746,
       "bank_account_id": "bb-847-8",
       "banco": "Banco do Brasil - Ag: 3219-0 Cc: 847-8",
       "banco_curto": "Banco do Brasil",
@@ -14647,9 +15014,9 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Consumo / aluguel / serviço",
       "comprovante": {
-        "url": "/data/comprovantes/2026-11/2026-11-30_591211b7_ALELO-S-A.pdf",
-        "file_name": "2026-11-30_591211b7_ALELO-S-A.pdf",
-        "page": 1,
+        "url": "/data/comprovantes/2026-11/2026-11-30_9ac2421a_ALELO-S-A.pdf",
+        "file_name": "2026-11-30_9ac2421a_ALELO-S-A.pdf",
+        "page": 15,
         "autenticacao": "5.E8E.EBC.C70.AA7.097",
         "agencia": "3219-0",
         "conta": "847-8"
@@ -14670,14 +15037,21 @@ export const BOLETOS_FORNECEDORES_2026_11 = {
       "forma": "boleto",
       "match_score": 0,
       "fonte_titulo": null,
-      "bank_id": 18937,
+      "bank_id": 25872,
       "bank_account_id": "itau-29660-2",
       "banco": "Banco Itaú - Ag: 4826 Cc: 29660-2",
       "banco_curto": "Itaú 29660-2",
       "bank_description": "BOLETO PAGO TABONE INDUSTRIA E COMERCIO DE PLASTICOS 90.102.609/0001-64",
       "categoria": "Pagamento a fornecedor (boleto)",
       "obs": "Sem título no Contas a Pagar / não conciliado",
-      "comprovante": null
+      "comprovante": {
+        "url": "/data/comprovantes/2026-11/2026-11-30_74f2a973_TABONE-INDUSTRIA-E-COMER.pdf",
+        "file_name": "2026-11-30_74f2a973_TABONE-INDUSTRIA-E-COMER.pdf",
+        "page": 1,
+        "autenticacao": "20D4FD99D390FB7B1BE48BB1DDF5171354122A80",
+        "agencia": "4826",
+        "conta": "29660-2"
+      }
     }
   ]
 };

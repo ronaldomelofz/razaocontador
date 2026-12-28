@@ -32,6 +32,8 @@ const KNOWN_NAMES = {
   '1.01.01.01.02.0008': 'Mercado Pago',
   '1.01.01.01.02.0010': 'Banco Itaú - Ag: 8840 Cc: 57563-6',
   '1.01.01.01.03.0001': 'Aplicação Auto Mais',
+  // Criada no sistema em 28/12/2026; não consta nos balancetes (código a confirmar no Alterdata)
+  '1.01.03.01.02.0004': 'Cielo',
   '2.02.01.04.01.0001': 'Dividendos a Pagar - Ariosto',
   '2.02.01.04.01.0002': 'Dividendos a Pagar - Ronaldo',
 };

@@ -5,17 +5,24 @@
 
 export const RULES = [
   // [regex, categoria, conta_contrapartida, natureza]
+  // Fatura do cartão Inter traz o nome do sócio ("Pagamento Fatura - RONALDO MELO FRAZAO"): vem antes dos sócios
+  [/Pagamento efetuado:? Pagamento fatura/i, 'Pagamento fatura cartão', '2.01.01.15.02.0001', 'operacional'],
   // --- Sócios (Ronaldo Melo Frazão e Ariosto Falcão Martins) — antes de recebimento cliente ---
   [/PIX.*(RECEBIDO|ENVIADO).*RONALDO\s*MEL|RONALDO\s*MELO\s*FRAZ/i, 'Movimentação sócio Ronaldo Melo Frazão', '2.02.01.04.01.0002', 'societaria'],
   [/PIX.*(RECEBIDO|ENVIADO).*ARIOSTO\s*FALC/i, 'Movimentação sócio Ariosto Falcão Martins', '2.02.01.04.01.0001', 'societaria'],
   // --- Transferências entre contas próprias (CNPJ da empresa) ---
-  [/10876822000194|PIX.*(RECEBIDO|ENVIADO).*FALCAO\s*&?\s*FR|PIX.*MADEPINUS/i, 'Transferência entre contas próprias', '1.01.01.01.02.0002', 'interna'],
+  [/10876822000194|PIX.*(RECEBIDO|ENVIADO).*FALCAO\s*&?\s*FR|PIX.*MADEPINUS|^PAGAMENTOS MADEPINUS/i, 'Transferência entre contas próprias', '1.01.01.01.02.0002', 'interna'],
   // --- Aplicação automática BB (varredura diária de saldo) ---
   // Extrato traz "Rende Fácil" / "Rende Facil" (não "Rend Fácil")
   [/REND[EI]?\s*F[ÁA]CIL/i, 'Aplicação financeira — BB Rende Fácil (transferência automática)', '1.01.01.01.03.0002', 'interna'],
   // Concentrador cartão Itaú 57563 → conta corrente (com ou sem "AUTOM.")
   [/TRANSFER[ÊE]NCIA\s+(AUTOM\.?\s*)?RECEBIDA\s*8840/i, 'Recebimento cartão (concentrador Itaú)', '1.01.03.01.02.0003', 'operacional'],
   [/TRANSFER[ÊE]NCIA\s+(AUTOM\.?\s*)?RECEBIDA\s*H\s*II/i, 'Recebimento cartão (concentrador)', '1.01.03.01.02.0003', 'operacional'],
+  // Outra ponta (saída da 57563) das duas regras acima: mesma conta transitória, que assim zera
+  [/TRANSFER[ÊE]NCIA\s+(AUTOM\.?\s*)?ENVIADA\s*(4826|C\s*A\b)/i, 'Repasse cartão para conta corrente (29660-2)', '1.01.03.01.02.0003', 'operacional'],
+  [/^RECEBIMENTOS?\s+CIELO/i, 'Recebimento cartão (Cielo)', '1.01.03.01.02.0004', 'operacional'],
+  // Débito mensal de R$ 49,00: tarifa/aluguel da maquininha (confirmado pelo usuário em 28/12/2026)
+  [/^SISDEB\s+REDECARD/i, 'Tarifa com cartões (maquininha Rede)', '4.02.02.01.03.0007', 'financeira'],
   [/PAGAMENTOS?\s+REDECARD/i, 'Repasse / liquidação REDECARD', '1.01.03.01.02.0003', 'operacional'],
   [/TEG EX GAR/i, 'Repasse garantia cartão (TEG)', '1.01.03.01.02.0003', 'operacional'],
   // BB traz data/hora/CNPJ entre "Recebido" e o nome
@@ -43,7 +50,12 @@ export const RULES = [
   [/Pagamento fatura cartao/i, 'Pagamento fatura cartão', '2.01.01.15.02.0001', 'operacional'],
   [/HOME CONTABILIDADE/i, 'Honorários contábeis', '4.02.01.01.07.0001', 'operacional'],
   [/ALTERDATA/i, 'Despesa sistema ERP', '4.02.01.01.04', 'operacional'],
-  [/AGUAS DE TERESINA|Agua e Esgoto/i, 'Despesa consumo (água)', '4.02.01.01.04.0001', 'operacional'],
+  // Certificado digital, NFS-e da CYAN Tecnologia (confirmado pelo usuário em 28/12/2026)
+  [/MUNDO DIGITAL/i, 'Certificado digital', '4.02.01.01.05.0001', 'operacional'],
+  [/^Cashback/i, 'Outras receitas (cashback BB)', '3.01.06.01.01.0002', 'operacional'],
+  // Mesmo tratamento dado pelo usuário em 06/2026 (estorno de valor pago a maior)
+  [/Pix-Recebimento devolvido/i, 'Devolução de Pix a cliente', '3.01.03.01.01.0001', 'operacional'],
+  [/AGUAS (DE )?TERESINA|Agua e Esgoto/i, 'Despesa consumo (água)', '4.02.01.01.04.0001', 'operacional'],
   [/EQUATORIAL PIAUI|Energia Eletrica/i, 'Despesa consumo (energia)', '4.02.01.01.04.0006', 'operacional'],
   // \b evita casar "imPOSTOs"
   [/\bPOSTOS?\b|COMBUST[ÍI]VE(L|IS)/i, 'Despesa combustível', '4.02.01.01.06.0001', 'operacional'],

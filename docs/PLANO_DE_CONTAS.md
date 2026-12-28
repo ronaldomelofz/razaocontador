@@ -11,6 +11,7 @@ Extraído dos balancetes oficiais (Fev/2026 e Jul/2025). Usar como referência p
 - 1.01.03.01.01.0001 — Duplicatas a Receber (Clientes Diversos)
 - 1.01.03.01.02.0001 — Cartões a Receber — CrediShop
 - 1.01.03.01.02.0003 — Cartões a Receber — Rede
+- 1.01.03.01.02.0004 — Cartões a Receber — Cielo (criada em 28/12/2026, fora dos balancetes; confirmar o código no Alterdata)
 - 1.01.04.01.01.0001 — Adiantamento a Fornecedores
 - 1.01.04.01.05.0005 — ICMS a Recuperar
 - 1.01.15.01.01.0001 — Estoque Mercadoria (Matriz)
