@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-21T11:56:16.068Z",
+  "generatedAt": "2026-12-28T12:51:02.121Z",
   "month": "2026-09",
   "networkRoot": "\\\\192.168.1.190\\f\\ALAINE - CONTADORA\\09-2026",
   "summary": {
-    "qtd_total": 612,
-    "qtd_nfe": 131,
-    "qtd_nfce": 481,
-    "qtd_conciliados": 463,
+    "qtd_total": 605,
+    "qtd_nfe": 130,
+    "qtd_nfce": 475,
+    "qtd_conciliados": 469,
     "qtd_parciais": 0,
-    "qtd_pendentes": 149,
-    "total_valor": 206996.33,
+    "qtd_pendentes": 136,
+    "total_valor": 202140.15,
     "card_sales_indexed": 681,
-    "bank_txs": 465
+    "bank_txs": 461
   },
   "items": [
     {
@@ -321,28 +321,6 @@
         }
       ],
       "status": "pendente"
-    },
-    {
-      "date": "2026-09-01",
-      "time": "10:10",
-      "doc_number": "59888",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "ERENICE CARVALHO SOUSA",
-      "total_value": 35.15,
-      "payment_summary": "Cartão de débito R$ 35.15",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 35.15,
-          "match_status": "conciliado",
-          "match_type": "operadora_cartao",
-          "match_detail": "Débito à vista · Visa · 2026-09-01",
-          "match_source": "cielo"
-        }
-      ],
-      "status": "conciliado"
     },
     {
       "date": "2026-09-01",
@@ -688,13 +666,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 310.01,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-01 · bb-847-8 · Pix - Recebido 01/09 09:29 21111336000100 V R COSTA L",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-01",
@@ -1348,13 +1326,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 18,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-02 · bb-847-8 · Pix - Recebido 02/09 13:20 76048403372 MANOEL COSME C",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-02",
@@ -3316,28 +3294,6 @@
     },
     {
       "date": "2026-09-09",
-      "time": "08:30",
-      "doc_number": "59989",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": null,
-      "total_value": 68.67,
-      "payment_summary": "Crédito loja R$ 68.67",
-      "payments": [
-        {
-          "forma": "Crédito loja",
-          "forma_code": "05",
-          "valor": 68.67,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
-    },
-    {
-      "date": "2026-09-09",
       "time": "08:36",
       "doc_number": "59990",
       "doc_type": "NFC-e",
@@ -3834,13 +3790,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 934.59,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-11 · bb-847-8 · Pix - Recebido 11/09 13:21 07344790000171 CENTROCARDI",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-09",
@@ -4362,13 +4318,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 63.25,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-10 · bb-847-8 · Pix - Recebido 10/09 09:51 48662685000168 NR MOVEIS E",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-10",
@@ -4384,13 +4340,13 @@
           "forma": "Sem pagamento",
           "forma_code": "90",
           "valor": 0,
-          "match_status": "conciliado",
-          "match_type": "extrato_bancario",
-          "match_detail": "2026-09-15 · itau-29660-2 · RENDIMENTOS REND PAGO APLIC AUT MAIS",
-          "match_source": "itau-29660-2"
+          "match_status": "pendente",
+          "match_type": null,
+          "match_detail": null,
+          "match_source": null
         }
       ],
-      "status": "conciliado"
+      "status": "pendente"
     },
     {
       "date": "2026-09-10",
@@ -5000,13 +4956,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 55,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-10 · bb-847-8 · Pix - Recebido 10/09 15:44 01469755378 WILSON MARCOS",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-11",
@@ -6188,13 +6144,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 160,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-15 · bb-847-8 · Pix - Recebido 15/09 07:47 03195730367 Jailson de Oli",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-15",
@@ -6396,28 +6352,6 @@
     },
     {
       "date": "2026-09-15",
-      "time": "12:48",
-      "doc_number": "60939",
-      "doc_type": "NF-e",
-      "doc_model": "55",
-      "counterparty": "SINERGIA COMERCIO ATACADISTA LTDA",
-      "total_value": 4163.72,
-      "payment_summary": "Cartão de crédito R$ 4163.72",
-      "payments": [
-        {
-          "forma": "Cartão de crédito",
-          "forma_code": "03",
-          "valor": 4163.72,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
-    },
-    {
-      "date": "2026-09-15",
       "time": "14:12",
       "doc_number": "60940",
       "doc_type": "NF-e",
@@ -6484,8 +6418,8 @@
     },
     {
       "date": "2026-09-16",
-      "time": "08:26",
-      "doc_number": "60096",
+      "time": "08:33",
+      "doc_number": "60097",
       "doc_type": "NFC-e",
       "doc_model": "65",
       "counterparty": "ANTONIO FERNANDES DA SILVA",
@@ -6503,28 +6437,6 @@
         }
       ],
       "status": "conciliado"
-    },
-    {
-      "date": "2026-09-16",
-      "time": "08:33",
-      "doc_number": "60097",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "ANTONIO FERNANDES DA SILVA",
-      "total_value": 7,
-      "payment_summary": "Cartão de débito R$ 7.00",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 7,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
     },
     {
       "date": "2026-09-16",
@@ -7596,13 +7508,13 @@
           "forma": "Sem pagamento",
           "forma_code": "90",
           "valor": 0,
-          "match_status": "conciliado",
-          "match_type": "extrato_bancario",
-          "match_detail": "2026-09-21 · bb-847-8 · Pix - Recebido 21/09 19:21 01027058000191 Cielo Bank",
-          "match_source": "bb-847-8"
+          "match_status": "pendente",
+          "match_type": null,
+          "match_detail": null,
+          "match_source": null
         }
       ],
-      "status": "conciliado"
+      "status": "pendente"
     },
     {
       "date": "2026-09-17",
@@ -9520,28 +9432,6 @@
     },
     {
       "date": "2026-09-22",
-      "time": "16:01",
-      "doc_number": "60216",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "ADALBERTO AVELINO DA SILVA",
-      "total_value": 25.18,
-      "payment_summary": "Cartão de débito R$ 25.18",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 25.18,
-          "match_status": "conciliado",
-          "match_type": "operadora_cartao",
-          "match_detail": "Débito pré-pago · Elo · 2026-09-22",
-          "match_source": "cielo"
-        }
-      ],
-      "status": "conciliado"
-    },
-    {
-      "date": "2026-09-22",
       "time": "16:11",
       "doc_number": "60217",
       "doc_type": "NFC-e",
@@ -10170,13 +10060,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 471.71,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-23 · bb-847-8 · Pix - Recebido 23/09 16:15 21111336000100 V R COSTA L",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-24",
@@ -10397,28 +10287,6 @@
         }
       ],
       "status": "conciliado"
-    },
-    {
-      "date": "2026-09-24",
-      "time": "10:22",
-      "doc_number": "60245",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "ERASMO DA COSTA RABELO",
-      "total_value": 459.11,
-      "payment_summary": "Cartão de débito R$ 459.11",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 459.11,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
     },
     {
       "date": "2026-09-24",
@@ -11490,13 +11358,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 72,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-25 · bb-847-8 · Pix - Recebido 25/09 07:57 09344787000183 M C CONCEIC",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-25",
@@ -11896,28 +11764,6 @@
     },
     {
       "date": "2026-09-28",
-      "time": "09:07",
-      "doc_number": "60302",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "ANTONIO FERNANDES DE SOUSA NETO",
-      "total_value": 97.35,
-      "payment_summary": "Cartão de débito R$ 97.35",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 97.35,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
-    },
-    {
-      "date": "2026-09-28",
       "time": "09:23",
       "doc_number": "60303",
       "doc_type": "NFC-e",
@@ -12260,13 +12106,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 150,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-25 · bb-847-8 · Pix - Recebido 25/09 16:35 50992877000184 PIEROTE MOV",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-28",
@@ -13426,13 +13272,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 23.43,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-09-30 · bb-847-8 · Pix - Recebido 30/09 14:58 50992877000184 PIEROTE MOV",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-09-30",

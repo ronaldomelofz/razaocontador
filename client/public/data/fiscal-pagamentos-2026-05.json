@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-21T11:55:16.657Z",
+  "generatedAt": "2026-12-28T12:50:51.666Z",
   "month": "2026-05",
   "networkRoot": "\\\\192.168.1.190\\f\\ALAINE - CONTADORA\\05-2026",
   "summary": {
-    "qtd_total": 637,
-    "qtd_nfe": 140,
-    "qtd_nfce": 497,
-    "qtd_conciliados": 385,
+    "qtd_total": 634,
+    "qtd_nfe": 139,
+    "qtd_nfce": 495,
+    "qtd_conciliados": 399,
     "qtd_parciais": 0,
-    "qtd_pendentes": 252,
-    "total_valor": 316658.89,
+    "qtd_pendentes": 235,
+    "total_valor": 315892.85,
     "card_sales_indexed": 513,
     "bank_txs": 146
   },
@@ -3184,28 +3184,6 @@
     },
     {
       "date": "2026-05-09",
-      "time": "09:56",
-      "doc_number": "57798",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "RAIMUNDO NYLO ALEXSANDRE SILVA LEAL",
-      "total_value": 19.49,
-      "payment_summary": "Espécie (dinheiro) R$ 19.49",
-      "payments": [
-        {
-          "forma": "Espécie (dinheiro)",
-          "forma_code": "01",
-          "valor": 19.49,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
-    },
-    {
-      "date": "2026-05-09",
       "time": "10:03",
       "doc_number": "57799",
       "doc_type": "NFC-e",
@@ -4230,13 +4208,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 259.9,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-12 · inter-9908006-0 · Pix recebido: Cp :05477038-BARROSO ARTEFATOS PARA MADEIRA LT",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-13",
@@ -4362,13 +4340,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 5424,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-12 · inter-9908006-0 · Pix recebido: Cp :00000000-CASAMATER CASA SAUDE MATERNIDADE ",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-14",
@@ -4922,28 +4900,6 @@
     },
     {
       "date": "2026-05-14",
-      "time": "11:26",
-      "doc_number": "60216",
-      "doc_type": "NF-e",
-      "doc_model": "55",
-      "counterparty": "KESSIO PABLO PEREIRA DOS SANTOS",
-      "total_value": 410,
-      "payment_summary": "Espécie (dinheiro) R$ 410.00",
-      "payments": [
-        {
-          "forma": "Espécie (dinheiro)",
-          "forma_code": "01",
-          "valor": 410,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
-    },
-    {
-      "date": "2026-05-14",
       "time": "11:29",
       "doc_number": "60217",
       "doc_type": "NF-e",
@@ -4963,28 +4919,6 @@
         }
       ],
       "status": "conciliado"
-    },
-    {
-      "date": "2026-05-15",
-      "time": "07:17",
-      "doc_number": "57852",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "ROGERIO BORGES DA CUNHA",
-      "total_value": 336.55,
-      "payment_summary": "Cartão de crédito R$ 336.55",
-      "payments": [
-        {
-          "forma": "Cartão de crédito",
-          "forma_code": "03",
-          "valor": 336.55,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
     },
     {
       "date": "2026-05-15",
@@ -5396,13 +5330,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 114.7,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-15 · inter-9908006-0 · Pix recebido: Cp :00000000-M C CONCEICAO FILHO",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-15",
@@ -6628,13 +6562,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 67.8,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-19 · inter-9908006-0 · Pix recebido: Cp :00000000-M C CONCEICAO FILHO",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-19",
@@ -6650,13 +6584,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 55,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-19 · inter-9908006-0 · Pix recebido: Cp :00360305-BARROSO ARTEFATOS P. M. LTDA",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-19",
@@ -6694,13 +6628,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 380,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-19 · inter-9908006-0 · Pix recebido: Cp :00360305-BARROSO ARTEFATOS P. M. LTDA",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-19",
@@ -8014,13 +7948,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 7528.36,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-20 · inter-9908006-0 · Pix recebido: Cp :00000000-CASAMATER CASA SAUDE MATERNIDADE ",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-21",
@@ -10104,13 +10038,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 67.54,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-25 · inter-9908006-0 · Pix recebido: Cp :00000000-MANOEL COSME CONCEICAO FH",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-25",
@@ -10808,13 +10742,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 306,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-26 · inter-9908006-0 · Pix recebido: Cp :00360305-BARROSO ARTEFATOS P. M. LTDA",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-26",
@@ -12502,13 +12436,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 133,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-28 · inter-9908006-0 · Pix recebido: Cp :00000000-M C CONCEICAO FILHO",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-28",
@@ -12634,13 +12568,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 431.34,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-28 · inter-9908006-0 · Pix recebido: 00019 195892593 JHONNAS DE SOUSA GOVEIA 059657",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-28",
@@ -12656,13 +12590,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 51.51,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-28 · inter-9908006-0 · Pix recebido: 00019 195892593 JHONNAS DE SOUSA GOVEIA 059657",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-29",
@@ -13338,13 +13272,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 2589.19,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-28 · inter-9908006-0 · Pix recebido: 00019 62930451 WILSON SILVA",
+          "match_source": "inter-9908006-0"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-05-29",
@@ -14020,13 +13954,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 26,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-05-29 · bb-847-8 · Pix - Recebido 29/05 16:35 31430596000193 AMBIENTARE",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     }
   ]
 }

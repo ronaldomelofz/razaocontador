@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-21T11:55:37.491Z",
+  "generatedAt": "2026-12-28T12:49:39.842Z",
   "month": "2026-06",
   "networkRoot": "\\\\192.168.1.190\\f\\ALAINE - CONTADORA\\06-2026",
   "summary": {
-    "qtd_total": 735,
-    "qtd_nfe": 201,
-    "qtd_nfce": 534,
-    "qtd_conciliados": 523,
+    "qtd_total": 730,
+    "qtd_nfe": 200,
+    "qtd_nfce": 530,
+    "qtd_conciliados": 537,
     "qtd_parciais": 0,
-    "qtd_pendentes": 212,
-    "total_valor": 263615.78,
+    "qtd_pendentes": 193,
+    "total_valor": 262896.69,
     "card_sales_indexed": 681,
-    "bank_txs": 586
+    "bank_txs": 583
   },
   "items": [
     {
@@ -808,28 +808,6 @@
     },
     {
       "date": "2026-06-02",
-      "time": "09:10",
-      "doc_number": "58208",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "NILTON CESAR DO SANTOS",
-      "total_value": 48.5,
-      "payment_summary": "Cartão de débito R$ 48.50",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 48.5,
-          "match_status": "conciliado",
-          "match_type": "operadora_cartao",
-          "match_detail": "Débito pré-pago · Visa · 2026-06-02",
-          "match_source": "cielo"
-        }
-      ],
-      "status": "conciliado"
-    },
-    {
-      "date": "2026-06-02",
       "time": "09:17",
       "doc_number": "58209",
       "doc_type": "NFC-e",
@@ -1282,13 +1260,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 64.9,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-01 · bb-847-8 · Pix - Recebido 01/06 15:31 01469755378 WILSON MARCOS",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-02",
@@ -1370,13 +1348,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 102,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-02 · bb-847-8 · Pix - Recebido 02/06 16:03 08349780000191 BARROSO ART",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-02",
@@ -1392,13 +1370,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 267.5,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-02 · bb-847-8 · Pix - Recebido 02/06 16:43 02569835340 EDUARDO P SAMP",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-03",
@@ -1446,8 +1424,8 @@
     },
     {
       "date": "2026-06-03",
-      "time": "08:34",
-      "doc_number": "58227",
+      "time": "08:41",
+      "doc_number": "58228",
       "doc_type": "NFC-e",
       "doc_model": "65",
       "counterparty": null,
@@ -1465,28 +1443,6 @@
         }
       ],
       "status": "conciliado"
-    },
-    {
-      "date": "2026-06-03",
-      "time": "08:41",
-      "doc_number": "58228",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": null,
-      "total_value": 67.43,
-      "payment_summary": "Cartão de crédito R$ 67.43",
-      "payments": [
-        {
-          "forma": "Cartão de crédito",
-          "forma_code": "03",
-          "valor": 67.43,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
     },
     {
       "date": "2026-06-03",
@@ -1942,13 +1898,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 110,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-03 · bb-847-8 · Pix - Recebido 03/06 10:10 08349780000191 BARROSO ART",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-03",
@@ -2162,13 +2118,13 @@
           "forma": "Sem pagamento",
           "forma_code": "90",
           "valor": 0,
-          "match_status": "conciliado",
-          "match_type": "extrato_bancario",
-          "match_detail": "2026-06-03 · itau-29660-2 · RENDIMENTOS REND PAGO APLIC AUT MAIS",
-          "match_source": "itau-29660-2"
+          "match_status": "pendente",
+          "match_type": null,
+          "match_detail": null,
+          "match_source": null
         }
       ],
-      "status": "conciliado"
+      "status": "pendente"
     },
     {
       "date": "2026-06-04",
@@ -2920,28 +2876,6 @@
     },
     {
       "date": "2026-06-05",
-      "time": "15:29",
-      "doc_number": "60346",
-      "doc_type": "NF-e",
-      "doc_model": "55",
-      "counterparty": "F. R. INDUSTRIA E COMERCIO DE MOVEIS LTDA",
-      "total_value": 365.66,
-      "payment_summary": "Cartão de crédito R$ 365.66",
-      "payments": [
-        {
-          "forma": "Cartão de crédito",
-          "forma_code": "03",
-          "valor": 365.66,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
-        }
-      ],
-      "status": "pendente"
-    },
-    {
-      "date": "2026-06-05",
       "time": "15:39",
       "doc_number": "60347",
       "doc_type": "NF-e",
@@ -3199,28 +3133,6 @@
           "match_status": "conciliado",
           "match_type": "operadora_cartao",
           "match_detail": "Débito pré-pago · Mastercard · 2026-06-06",
-          "match_source": "cielo"
-        }
-      ],
-      "status": "conciliado"
-    },
-    {
-      "date": "2026-06-06",
-      "time": "11:30",
-      "doc_number": "58283",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "AURELIO VINICIUS CARVALHO DA SILVA",
-      "total_value": 32,
-      "payment_summary": "Cartão de débito R$ 32.00",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 32,
-          "match_status": "conciliado",
-          "match_type": "operadora_cartao",
-          "match_detail": "Débito pré-pago · Visa · 2026-06-06",
           "match_source": "cielo"
         }
       ],
@@ -4284,28 +4196,6 @@
     },
     {
       "date": "2026-06-09",
-      "time": "10:10",
-      "doc_number": "58316",
-      "doc_type": "NFC-e",
-      "doc_model": "65",
-      "counterparty": "JOSE FRANCISCO CARDOSO DE OLIVEIRA",
-      "total_value": 205.5,
-      "payment_summary": "Cartão de débito R$ 205.50",
-      "payments": [
-        {
-          "forma": "Cartão de débito",
-          "forma_code": "04",
-          "valor": 205.5,
-          "match_status": "conciliado",
-          "match_type": "operadora_cartao",
-          "match_detail": "Débito à vista · Visa · 2026-06-09",
-          "match_source": "cielo"
-        }
-      ],
-      "status": "conciliado"
-    },
-    {
-      "date": "2026-06-09",
       "time": "10:23",
       "doc_number": "58317",
       "doc_type": "NFC-e",
@@ -4626,13 +4516,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 355.01,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-08 · bb-847-8 · Pix - Recebido 06/06 11:02 14833171000106 F. R. INDUS",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-09",
@@ -4714,13 +4604,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 604.8,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-08 · bb-847-8 · Pix - Recebido 08/06 15:10 01469755378 WILSON MARCOS",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-09",
@@ -4758,13 +4648,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 27,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-09 · bb-847-8 · Pix - Recebido 09/06 14:21 09344787000183 M C CONCEIC",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-09",
@@ -5264,13 +5154,13 @@
           "forma": "Sem pagamento",
           "forma_code": "90",
           "valor": 0,
-          "match_status": "conciliado",
-          "match_type": "extrato_bancario",
-          "match_detail": "2026-06-15 · itau-29660-2 · RENDIMENTOS REND PAGO APLIC AUT MAIS",
-          "match_source": "itau-29660-2"
+          "match_status": "pendente",
+          "match_type": null,
+          "match_detail": null,
+          "match_source": null
         }
       ],
-      "status": "conciliado"
+      "status": "pendente"
     },
     {
       "date": "2026-06-10",
@@ -5440,13 +5330,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 105,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-09 · bb-847-8 · Pix - Recebido 09/06 12:11 58745885000138 58.745.885",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-11",
@@ -6100,13 +5990,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 600,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-10 · bb-847-8 · Pix - Recebido 10/06 10:42 04396128000177 C R MACHADO",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-11",
@@ -7354,13 +7244,13 @@
           "forma": "Sem pagamento",
           "forma_code": "90",
           "valor": 0,
-          "match_status": "conciliado",
-          "match_type": "extrato_bancario",
-          "match_detail": "2026-06-18 · itau-29660-2 · RENDIMENTOS REND PAGO APLIC AUT MAIS",
-          "match_source": "itau-29660-2"
+          "match_status": "pendente",
+          "match_type": null,
+          "match_detail": null,
+          "match_source": null
         }
       ],
-      "status": "conciliado"
+      "status": "pendente"
     },
     {
       "date": "2026-06-13",
@@ -7376,13 +7266,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 2231.14,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-11 · bb-847-8 · Pix - Recebido 11/06 13:41 61948721368 MARCIA FERNAND",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-13",
@@ -7398,13 +7288,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 898,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-12 · bb-847-8 · Pix - Recebido 12/06 08:31 09344787000183 M C CONCEIC",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-13",
@@ -7772,13 +7662,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 296.9,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-12 · bb-847-8 · Pix - Recebido 12/06 11:58 06988475397 PAULO WUERBERT",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-15",
@@ -7926,13 +7816,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 274.9,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-15 · bb-847-8 · Pix - Recebido 15/06 14:34 48662685000168 NR MOVEIS E",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-16",
@@ -8498,13 +8388,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 49.5,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-16 · bb-847-8 · Pix - Recebido 16/06 08:10 09344787000183 M C CONCEIC",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-16",
@@ -9158,13 +9048,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 157.5,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-17 · bb-847-8 · Pix - Recebido 17/06 11:40 38920212368 CHRISTIANNE MA",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-17",
@@ -11028,13 +10918,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 421.2,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-17 · bb-847-8 · Pix - Recebido 17/06 15:49 00001469755378 WILSON MARC",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-20",
@@ -11292,13 +11182,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 360,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-19 · bb-847-8 · Pix - Recebido 19/06 10:29 22631240391 EDINA GLORIA C",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-20",
@@ -13668,13 +13558,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 92.01,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-24 · bb-847-8 · Pix - Recebido 24/06 11:18 58745885000138 58.745.885",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-25",
@@ -13734,13 +13624,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 3371.06,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-25 · bb-847-8 · Pix - Recebido 25/06 13:02 00003825242331 JULIANA EVA",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-25",
@@ -16044,13 +15934,13 @@
           "forma": "Depósito bancário",
           "forma_code": "16",
           "valor": 504,
-          "match_status": "pendente",
-          "match_type": null,
-          "match_detail": null,
-          "match_source": null
+          "match_status": "conciliado",
+          "match_type": "extrato_bancario",
+          "match_detail": "2026-06-30 · bb-847-8 · Pix - Recebido 30/06 10:51 08349780000191 BARROSO ART",
+          "match_source": "bb-847-8"
         }
       ],
-      "status": "pendente"
+      "status": "conciliado"
     },
     {
       "date": "2026-06-30",
