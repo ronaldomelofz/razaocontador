@@ -1,20 +1,10 @@
 {
-  "generatedAt": "2026-11-05T17:25:56.921Z",
+  "generatedAt": "2026-12-28T12:49:55.640Z",
   "month": "2026-07",
   "source": "RELATÓRIO SIAT 072026 - FALCÃO.xls",
-  "filter": "data_entrada",
-  "meta": {
-    "source": "RELATÓRIO SIAT 072026 - FALCÃO.xls",
-    "sheet": "Consulta NF-e",
-    "tipoConsulta": "01 - Notas Fiscais de Entrada para o Contribuinte",
-    "cnpj": "10876822000194",
-    "periodoEmissao": "15/05/2026 a 31/07/2026"
-  },
   "summary": {
     "notes": 23,
     "totalProdutos": 194508.5,
-    "excluidasSemDataEntrada": 11,
-    "excluidasOutroMesEntrada": 0,
     "byCfopEntrada": {
       "1102": {
         "n": 5,
@@ -30,7 +20,7 @@
       },
       "2102": {
         "n": 3,
-        "total": 12863.62
+        "total": 12863.619999999999
       },
       "2910": {
         "n": 2,
@@ -40,7 +30,7 @@
     "byUf": {
       "SP": {
         "n": 3,
-        "total": 21597.63
+        "total": 21597.629999999997
       },
       "PE": {
         "n": 2,
@@ -710,87 +700,5 @@
       "pis_value": null,
       "cofins_value": null
     }
-  ],
-  "excluded": {
-    "semDataEntrada": [
-      {
-        "doc_number": "193441",
-        "issue_date": "2026-05-15",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 125809.71,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "193442",
-        "issue_date": "2026-05-15",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 6790.49,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "332773",
-        "issue_date": "2026-07-21",
-        "counterparty_name": "FARBEN S/A INDUSTRIA QUIMICA",
-        "total_value": 4592.7,
-        "emit_uf": "SP"
-      },
-      {
-        "doc_number": "99627",
-        "issue_date": "2026-07-23",
-        "counterparty_name": "HD FERRAGENS PARA MOVEIS LTDA.",
-        "total_value": 6670.04,
-        "emit_uf": "PR"
-      },
-      {
-        "doc_number": "9761",
-        "issue_date": "2026-07-24",
-        "counterparty_name": "KitSul Componentes para Moveis LTDA",
-        "total_value": 2182.05,
-        "emit_uf": "RS"
-      },
-      {
-        "doc_number": "198010",
-        "issue_date": "2026-07-25",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 48088.38,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "198011",
-        "issue_date": "2026-07-25",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 14958.72,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "198281",
-        "issue_date": "2026-07-29",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 11280.78,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "198282",
-        "issue_date": "2026-07-29",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 7479.36,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "198283",
-        "issue_date": "2026-07-29",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 77966.28,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "3099",
-        "issue_date": "2026-07-30",
-        "counterparty_name": "JJI COMERCIO ATACADISTA LTDA",
-        "total_value": 10063.35,
-        "emit_uf": "CE"
-      }
-    ],
-    "outraDataEntrada": []
-  }
+  ]
 }

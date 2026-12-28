@@ -1,20 +1,10 @@
 {
-  "generatedAt": "2026-11-05T17:25:56.540Z",
+  "generatedAt": "2026-12-28T12:47:17.263Z",
   "month": "2026-09",
   "source": "Cópia de RELATÓRIO SIAT 092026 FALCÃO.xls",
-  "filter": "data_entrada",
-  "meta": {
-    "source": "Cópia de RELATÓRIO SIAT 092026 FALCÃO.xls",
-    "sheet": "Consulta NF-e",
-    "tipoConsulta": null,
-    "cnpj": "",
-    "periodoEmissao": null
-  },
   "summary": {
     "notes": 19,
     "totalProdutos": 193629.78,
-    "excluidasSemDataEntrada": 5,
-    "excluidasOutroMesEntrada": 0,
     "byCfopEntrada": {
       "1102": {
         "n": 3,
@@ -26,7 +16,7 @@
       },
       "2101": {
         "n": 11,
-        "total": 184539.33
+        "total": 184539.33000000002
       },
       "2102": {
         "n": 2,
@@ -36,11 +26,11 @@
     "byUf": {
       "ES": {
         "n": 5,
-        "total": 159773.52
+        "total": 159773.52000000002
       },
       "RS": {
         "n": 3,
-        "total": 11435.44
+        "total": 11435.439999999999
       },
       "GO": {
         "n": 1,
@@ -52,7 +42,7 @@
       },
       "PR": {
         "n": 2,
-        "total": 13716.65
+        "total": 13716.650000000001
       },
       "PI": {
         "n": 6,
@@ -598,45 +588,5 @@
       "pis_value": null,
       "cofins_value": null
     }
-  ],
-  "excluded": {
-    "semDataEntrada": [
-      {
-        "doc_number": "199281",
-        "issue_date": "2026-08-16",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 34354.52,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "199283",
-        "issue_date": "2026-08-16",
-        "counterparty_name": "Placas do Brasil S/A",
-        "total_value": 43314.6,
-        "emit_uf": "ES"
-      },
-      {
-        "doc_number": "467255",
-        "issue_date": "2026-09-22",
-        "counterparty_name": "EUCATEX INDUSTRIA E COMERCIO LTDA",
-        "total_value": 15231.73,
-        "emit_uf": "SP"
-      },
-      {
-        "doc_number": "10105",
-        "issue_date": "2026-09-28",
-        "counterparty_name": "KitSul Componentes para Moveis LTDA",
-        "total_value": 784.36,
-        "emit_uf": "RS"
-      },
-      {
-        "doc_number": "195834",
-        "issue_date": "2026-09-29",
-        "counterparty_name": "INDUSTRIA QUIMICA UNA LTDA",
-        "total_value": 5276.64,
-        "emit_uf": "SP"
-      }
-    ],
-    "outraDataEntrada": []
-  }
+  ]
 }

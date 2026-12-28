@@ -15,7 +15,7 @@ UI local: **+ Processar mês** → `POST /api/scan/process` (filho Node, não mo
 
 1. Varre UNC (`networkScanner`) + companion `-R`
 2. Limpa SQLite do mês
-3. Extratos → classifica → ledger
+3. Extratos → classifica → ledger (XLSX por último, ignorado se a conta já veio por TXT/CSV)
 4. XMLs (mês + vizinhos) → fiscal
 5. SIAT entradas (se houver)
 6. Conciliação banco ↔ fiscal

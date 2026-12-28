@@ -12,7 +12,23 @@ import dayjs from 'dayjs';
 function toNumber(v) {
   if (typeof v === 'number') return v;
   if (!v) return 0;
-  return parseFloat(String(v).replace(/\./g, '').replace(',', '.').trim());
+  const s = String(v).trim();
+  // "27.55" (ponto decimal, sem vírgula) não pode virar 2755
+  if (/^-?\d+\.\d{1,2}$/.test(s)) return parseFloat(s);
+  return parseFloat(s.replace(/\./g, '').replace(',', '.'));
+}
+
+/** Lê texto em UTF-8; se houver bytes inválidos, assume Windows-1252/latin1. */
+function readText(filePath) {
+  const buf = fs.readFileSync(filePath);
+  const utf8 = buf.toString('utf8');
+  return (utf8.includes('\uFFFD') ? buf.toString('latin1') : utf8).replace(/^\uFEFF/, '');
+}
+
+/** Divide uma linha CSV respeitando campos entre aspas. */
+function splitQuotedCsv(line) {
+  return [...line.matchAll(/"((?:[^"]|"")*)"|([^,]+)|(?<=,)(?=,|$)/g)]
+    .map((m) => (m[1] ?? m[2] ?? '').replace(/""/g, '"').trim());
 }
 
 function toISODate(d) {
@@ -57,12 +73,31 @@ export function parseItauCSV(filePath, { sep = ',' } = {}) {
   return out;
 }
 
-/** BB — linhas tipo: agencia;conta;;data;databalancete;...;historico;documento;valor;D/C;detalhamento */
+/**
+ * BB — dois formatos:
+ *  - legado: agencia;conta;;data;databalancete;...;historico;documento;valor;D/C;detalhamento
+ *  - novo (nov/2026): "Data","Lançamento","Detalhes","N° documento","Valor","Tipo Lançamento"
+ */
 export function parseBBCSV(filePath) {
-  const raw = fs.readFileSync(filePath, 'utf-8');
+  const raw = readText(filePath);
   const lines = raw.split('\n').map((l) => l.trim()).filter(Boolean);
   const out = [];
   for (const line of lines) {
+    if (/^"\d{2}\/\d{2}\/\d{4}",/.test(line)) {
+      const [dateStr, historico, detalhes, documento, valor] = splitQuotedCsv(line);
+      if (/Saldo Anterior|Saldo do dia|S A L D O/i.test(historico)) continue;
+      const amount = toNumber(valor);
+      if (!valor || Number.isNaN(amount)) continue;
+      out.push({
+        tx_date: toISODate(dateStr),
+        description: `${historico} ${detalhes}`.trim(),
+        counterparty: detalhes,
+        counterparty_doc: null,
+        amount,
+        external_ref: documento || null,
+      });
+      continue;
+    }
     const parts = line.split(';');
     if (parts.length < 10) continue;
     const dateStr = parts[3];
@@ -132,6 +167,14 @@ export function parseInterCSV(filePath) {
 export function parseItauXLSX(filePath) {
   const wb = xlsx.readFile(filePath);
   const sheet = wb.Sheets[wb.SheetNames[0]];
+  // O Itaú grava um intervalo (!ref) menor que o conteúdo — recalcula pelas células reais
+  const cells = Object.keys(sheet).filter((k) => /^[A-Z]+\d+$/.test(k)).map((k) => xlsx.utils.decode_cell(k));
+  if (cells.length) {
+    sheet['!ref'] = xlsx.utils.encode_range({
+      s: { r: 0, c: 0 },
+      e: { r: Math.max(...cells.map((c) => c.r)), c: Math.max(...cells.map((c) => c.c)) },
+    });
+  }
   const rows = xlsx.utils.sheet_to_json(sheet, { header: 1, raw: false });
   const out = [];
   for (const row of rows) {

@@ -11,6 +11,7 @@ import { enrichFuelRecord as enrichFuelRecord202607 } from '../data/fuelOcr2026-
 import { enrichFuelRecord as enrichFuelRecord202608 } from '../data/fuelOcr2026-08.js';
 import { enrichFuelRecord as enrichFuelRecord202609 } from '../data/fuelOcr2026-09.js';
 import { enrichFuelRecord as enrichFuelRecord202610 } from '../data/fuelOcr2026-10.js';
+import { enrichFuelRecord as enrichFuelRecord202611 } from '../data/fuelOcr2026-11.js';
 
 // Registro de leitura documental (OCR/manual) por mês de competência.
 const FUEL_ENRICHERS_BY_MONTH = {
@@ -19,6 +20,7 @@ const FUEL_ENRICHERS_BY_MONTH = {
   '2026-08': enrichFuelRecord202608,
   '2026-09': enrichFuelRecord202609,
   '2026-10': enrichFuelRecord202610,
+  '2026-11': enrichFuelRecord202611,
 };
 
 function enrichFuelRecord(record, month) {
@@ -113,6 +115,7 @@ function findFuelEntries(db, month) {
         OR le.description LIKE '%COMBUST%'
         OR rt.counterparty LIKE '%POSTO%'
       )
+      AND le.description NOT LIKE '%IMPOSTO%'
   `).all(`${month}%`, `${FUEL_ACCOUNT_PREFIX}%`);
 }
 
@@ -136,6 +139,16 @@ function matchEntry(file, entries, usedEntryIds, ocrAmount = null) {
     }
   }
 
+  // Valor do cupom conhecido: só vincula a lançamento de mesmo valor (±1 dia)
+  if (ocrAmount != null) {
+    const nearAmt = entries.filter(
+      (e) => file.doc_date && daysDiff(e.entry_date, file.doc_date) <= 1
+        && !usedEntryIds.has(e.id)
+        && Math.abs((e.amount || 0) - ocrAmount) < 0.05,
+    );
+    return nearAmt.length === 1 ? { entry: nearAmt[0], score: 0.88 } : null;
+  }
+
   if (sameDay.length === 1) return { entry: sameDay[0], score: 0.95 };
 
   const fileMins = file.doc_time ? timeFromText(file.doc_time) : null;
@@ -147,16 +160,6 @@ function matchEntry(file, entries, usedEntryIds, ocrAmount = null) {
     if (!best || score > best.score) best = { entry: e, score };
   }
   if (best) return best;
-
-  // Valor OCR em janela de ±1 dia
-  if (ocrAmount != null) {
-    const nearAmt = entries.filter(
-      (e) => file.doc_date && daysDiff(e.entry_date, file.doc_date) <= 1
-        && !usedEntryIds.has(e.id)
-        && Math.abs((e.amount || 0) - ocrAmount) < 0.05,
-    );
-    if (nearAmt.length === 1) return { entry: nearAmt[0], score: 0.88 };
-  }
 
   const near = entries.filter((e) => file.doc_date && daysDiff(e.entry_date, file.doc_date) <= 1 && !usedEntryIds.has(e.id));
   if (near.length === 1) return { entry: near[0], score: 0.6 };

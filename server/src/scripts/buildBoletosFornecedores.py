@@ -153,9 +153,9 @@ def detect_forma(desc):
         return "pix"
     if "boleto" in d or "titulo" in d or "título" in d:
         return "boleto"
-    if "pagto conta" in d or "pagamento conta" in d:
+    if "pagto conta" in d or "pgto conta" in d or "pagamento conta" in d:
         return "conta_consumo"
-    if "imposto" in d or "arrec" in d:
+    if "imposto" in d or "arrec" in d or re.match(r"pagamentos\s+(sefaz|receita fed|cef matriz)", d):
         return "imposto"
     if "ted" in d or "doc " in d:
         return "ted"
@@ -193,7 +193,8 @@ def is_diverse_payment(entry):
     if re.search(
         r"pagamento de boleto|pagamento de titulos?|sispag|"
         r"pix\s*-?\s*enviado|pix enviado|"
-        r"pagto conta|impostos\s+gov|arrec\s+icms",
+        r"pagto conta|pgto conta|impostos\s+gov|arrec\s+icms|pagamento de impostos|"
+        r"^pagamentos\s+(sefaz|receita fed|cef matriz)",
         dl,
     ):
         return True
@@ -539,6 +540,28 @@ def parse_bb_comprovantes(pdf_path):
     pages = []
     for i in range(len(doc)):
         t = doc[i].get_text("text")
+        # Layout do App BB: "Comprovante BB / R$ valor / dd/mm/aaaa às hh:mm:ss / tipo"
+        app = re.search(r"Comprovante BB\s*\n\s*R\$\s*([\d.]+,\d{2})\s*\n\s*(\d{2}/\d{2}/\d{4}) às", t)
+        if app:
+            ben = re.search(r"(?:Bene(?:fi|ﬁ)ciário|Convênio|Recebedor)\s*\n(.+)", t)
+            aut = re.search(r"Autenticação SISBB:\s*([0-9A-F.]+)", t)
+            valor = parse_br(app.group(1))
+            pages.append(
+                {
+                    "page": i + 1,
+                    "page_index": i,
+                    "beneficiario": ben.group(1).strip() if ben else "",
+                    "data_pagamento": parse_date_br(app.group(2)),
+                    "valor_documento": valor,
+                    "valor_cobrado": valor,
+                    "juros_multa": 0.0,
+                    "autenticacao": aut.group(1) if aut else None,
+                    "agencia": "3219-0",
+                    "conta": "847-8",
+                    "is_pix": "Pix Enviado" in t,
+                }
+            )
+            continue
         is_pix = "Comprovante Pix" in t
         is_pay = "COMPROVANTE DE PAGAMENTO" in t or is_pix
         if not is_pay:
@@ -800,6 +823,19 @@ def link_comprovantes(month, items):
             doc.close()
         except Exception as err:
             print(f"  ⚠️ BB {pdf}: {err}")
+
+    # Comprovantes BB avulsos (contas de consumo, notas diversas). A pasta também guarda
+    # pagamentos do mês seguinte com o mesmo valor: exige a mesma data do extrato.
+    for pdf in sources["other"]:
+        try:
+            doc, pages = parse_bb_comprovantes(pdf)
+            for item in items:
+                same_day = [p for p in pages if p["data_pagamento"] == item.get("data_pagamento")]
+                if same_day:
+                    _match_and_attach(doc, same_day, [item], month, bank_filter="bb-847-8")
+            doc.close()
+        except Exception as err:
+            print(f"  ⚠️ avulso {pdf}: {err}")
 
     itau_banks = sorted({
         i.get("bank_account_id")

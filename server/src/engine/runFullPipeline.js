@@ -12,7 +12,9 @@ import Database from 'better-sqlite3';
 import { fileURLToPath } from 'node:url';
 import { dbPath, netlifyDataRoot } from '../config.js';
 import { writeMonthsIndex } from './writeMonthsIndex.js';
-import { scanMonthFolder, collectXmlFilesForMonth, listNetworkMonths } from './networkScanner.js';
+import {
+  scanMonthFolder, collectXmlFilesForMonth, listNetworkMonths, dedupeXmlFiles, dropCancelledXml,
+} from './networkScanner.js';
 import { parseStatement } from '../parsers/bankStatement.js';
 import { parseNFeXML } from '../parsers/xmlFiscal.js';
 import { classifyTransaction } from './classify.js';
@@ -82,8 +84,15 @@ export function runFullPipeline(month) {
   const fiscalDocs = [];
 
   // Processa extratos bancários
-  const statements = files.filter((f) => f.kind === 'extrato' && f.bank_account_id);
+  // XLSX por último: só entra se a conta não teve lançamentos em TXT/CSV (é o mesmo extrato)
+  const statements = files.filter((f) => f.kind === 'extrato' && f.bank_account_id)
+    .sort((a, b) => (a.ext === '.xlsx') - (b.ext === '.xlsx'));
+  const accountsImported = new Set();
   for (const file of statements) {
+    if (file.ext === '.xlsx' && accountsImported.has(file.bank_account_id)) {
+      console.log(`↷ Extrato ${file.name} — ignorado (conta já importada por TXT/CSV)`);
+      continue;
+    }
     const bankAccount = getBankAccount.get(file.bank_account_id);
     if (!bankAccount) {
       console.warn(`⚠️  Conta ${file.bank_account_id} não cadastrada — pulando ${file.name}`);
@@ -137,6 +146,7 @@ export function runFullPipeline(month) {
       }
     });
     insertMany(txs);
+    if (txs.length) accountsImported.add(file.bank_account_id);
     console.log(`✔ Extrato ${file.name} — ${txs.length} lançamentos`);
   }
 
@@ -145,8 +155,8 @@ export function runFullPipeline(month) {
   const xmlCross = collectXmlFilesForMonth(month);
   const xmlByPath = new Map();
   for (const f of [...xmlFromScan, ...xmlCross]) xmlByPath.set(f.path, f);
-  const xmlFiles = [...xmlByPath.values()];
-  console.log(`📄 XMLs indexados: ${xmlFiles.length} (pasta do mês + vizinhas)`);
+  const { files: xmlFiles, dropped: xmlCancelled } = dropCancelledXml(dedupeXmlFiles([...xmlByPath.values()]));
+  console.log(`📄 XMLs indexados: ${xmlFiles.length} únicos (pasta do mês + vizinhas) · ${xmlCancelled} notas canceladas fora`);
 
   let xmlParsed = 0;
   let xmlOtherMonth = 0;

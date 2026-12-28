@@ -1,13 +1,602 @@
 {
-  "generatedAt": "2026-11-05T17:23:51.046Z",
+  "generatedAt": "2026-12-28T12:49:22.636Z",
   "month": "2026-06",
   "source": "Cópia de RELATÓRIO SIAT 062026 FALCÃO.xls",
   "summary": {
-    "notes": 0,
-    "totalProdutos": 0,
-    "byCfopEntrada": {},
-    "byUf": {},
-    "byDestinacao": {}
+    "notes": 19,
+    "totalProdutos": 165687.65,
+    "byCfopEntrada": {
+      "1102": {
+        "n": 5,
+        "total": 3254.25
+      },
+      "1405": {
+        "n": 3,
+        "total": 1037.54
+      },
+      "1656": {
+        "n": 2,
+        "total": 650
+      },
+      "2101": {
+        "n": 5,
+        "total": 146390.41
+      },
+      "2102": {
+        "n": 5,
+        "total": 18573.629999999997
+      }
+    },
+    "byUf": {
+      "PR": {
+        "n": 3,
+        "total": 17954.67
+      },
+      "RS": {
+        "n": 2,
+        "total": 6019.04
+      },
+      "?": {
+        "n": 1,
+        "total": 0
+      },
+      "PI": {
+        "n": 9,
+        "total": 4681.25
+      },
+      "SP": {
+        "n": 2,
+        "total": 5343.639999999999
+      },
+      "ES": {
+        "n": 2,
+        "total": 131689.05
+      }
+    },
+    "byDestinacao": {
+      "REVENDA": {
+        "n": 11,
+        "total": 163209.21000000002
+      },
+      "CONSUMO": {
+        "n": 2,
+        "total": 452.52
+      },
+      "SUP. INFORMÁTICA": {
+        "n": 1,
+        "total": 66
+      },
+      "EMBALAGEM": {
+        "n": 1,
+        "total": 532.92
+      },
+      "PEÇA VEÍCULO": {
+        "n": 1,
+        "total": 560
+      },
+      "COMBUSTÍVEL": {
+        "n": 2,
+        "total": 650
+      },
+      "MANUTENÇÃO VEÍCULOS": {
+        "n": 1,
+        "total": 217
+      }
+    }
   },
-  "notes": []
+  "notes": [
+    {
+      "doc_number": "96162",
+      "doc_model": "55",
+      "issue_date": "2026-05-18",
+      "counterparty_name": "HD FERRAGENS PARA MOVEIS LTDA.",
+      "counterparty_doc": "05509961000140",
+      "emit_uf": "PR",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2102",
+      "cfops_entrada": [
+        "2102"
+      ],
+      "cfops_supplier": [
+        "6102"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 4222.75,
+      "item_count": 5,
+      "data_entrada": "2026-06-03",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "269037",
+      "doc_model": "55",
+      "issue_date": "2026-05-27",
+      "counterparty_name": "ROMETAL COMPONENTES PARA MOVEIS LTDA",
+      "counterparty_doc": "06925691000110",
+      "emit_uf": "RS",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2101",
+      "cfops_entrada": [
+        "2101"
+      ],
+      "cfops_supplier": [
+        "6101"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 2824.7,
+      "item_count": 5,
+      "data_entrada": "2026-06-10",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "5763",
+      "doc_model": "55",
+      "issue_date": "2026-05-29",
+      "counterparty_name": null,
+      "counterparty_doc": "34002198000164",
+      "emit_uf": null,
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": null,
+      "cfops_entrada": [],
+      "cfops_supplier": [],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 0,
+      "item_count": 1,
+      "data_entrada": "2026-06-01",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "676433",
+      "doc_model": "55",
+      "issue_date": "2026-06-01",
+      "counterparty_name": "ATACADAO S.A.",
+      "counterparty_doc": "75315333012620",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1102",
+      "cfops_entrada": [
+        "1102",
+        "1405"
+      ],
+      "cfops_supplier": [
+        "5102",
+        "5405"
+      ],
+      "destinacao": "CONSUMO",
+      "destinacoes": [
+        "CONSUMO"
+      ],
+      "total_value": 260.54,
+      "item_count": 8,
+      "data_entrada": "2026-06-01",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "200811",
+      "doc_model": "55",
+      "issue_date": "2026-06-02",
+      "counterparty_name": "TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA",
+      "counterparty_doc": "07272825004878",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1102",
+      "cfops_entrada": [
+        "1102"
+      ],
+      "cfops_supplier": [
+        "5102"
+      ],
+      "destinacao": "SUP. INFORMÁTICA",
+      "destinacoes": [
+        "SUP. INFORMÁTICA"
+      ],
+      "total_value": 66,
+      "item_count": 1,
+      "data_entrada": "2026-06-02",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "6182",
+      "doc_model": "55",
+      "issue_date": "2026-06-02",
+      "counterparty_name": "ANTONIO JOSE DA SILVA COMERCIO",
+      "counterparty_doc": "04239311000169",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1102",
+      "cfops_entrada": [
+        "1102"
+      ],
+      "cfops_supplier": [
+        "5102"
+      ],
+      "destinacao": "EMBALAGEM",
+      "destinacoes": [
+        "EMBALAGEM"
+      ],
+      "total_value": 532.92,
+      "item_count": 5,
+      "data_entrada": "2026-06-02",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "6199",
+      "doc_model": "55",
+      "issue_date": "2026-06-08",
+      "counterparty_name": "G M T CABRAL",
+      "counterparty_doc": "07197100000280",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1405",
+      "cfops_entrada": [
+        "1405"
+      ],
+      "cfops_supplier": [
+        "5405"
+      ],
+      "destinacao": "PEÇA VEÍCULO",
+      "destinacoes": [
+        "PEÇA VEÍCULO"
+      ],
+      "total_value": 560,
+      "item_count": 1,
+      "data_entrada": "2026-06-08",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "13168",
+      "doc_model": "55",
+      "issue_date": "2026-06-09",
+      "counterparty_name": "E CRISTINA DA SILVA EIRELI",
+      "counterparty_doc": "03590095000139",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1656",
+      "cfops_entrada": [
+        "1656"
+      ],
+      "cfops_supplier": [
+        "5656"
+      ],
+      "destinacao": "COMBUSTÍVEL",
+      "destinacoes": [
+        "COMBUSTÍVEL"
+      ],
+      "total_value": 250,
+      "item_count": 1,
+      "data_entrada": "2026-06-09",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "192874",
+      "doc_model": "55",
+      "issue_date": "2026-06-09",
+      "counterparty_name": "INDUSTRIA QUIMICA UNA LTDA",
+      "counterparty_doc": "60600152000238",
+      "emit_uf": "SP",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2101",
+      "cfops_entrada": [
+        "2101",
+        "2102"
+      ],
+      "cfops_supplier": [
+        "6101",
+        "6102"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 3957.64,
+      "item_count": 4,
+      "data_entrada": "2026-06-16",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "9493",
+      "doc_model": "55",
+      "issue_date": "2026-06-09",
+      "counterparty_name": "KitSul Componentes para Moveis LTDA",
+      "counterparty_doc": "06176367000147",
+      "emit_uf": "RS",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2102",
+      "cfops_entrada": [
+        "2102"
+      ],
+      "cfops_supplier": [
+        "6102"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 3194.34,
+      "item_count": 48,
+      "data_entrada": "2026-06-24",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "97281",
+      "doc_model": "55",
+      "issue_date": "2026-06-09",
+      "counterparty_name": "HD FERRAGENS PARA MOVEIS LTDA.",
+      "counterparty_doc": "05509961000140",
+      "emit_uf": "PR",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2102",
+      "cfops_entrada": [
+        "2102"
+      ],
+      "cfops_supplier": [
+        "6102"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 5812.9,
+      "item_count": 6,
+      "data_entrada": "2026-06-22",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "60606",
+      "doc_model": "55",
+      "issue_date": "2026-06-10",
+      "counterparty_name": "LAGE RENZETTI LTDA",
+      "counterparty_doc": "04932792000193",
+      "emit_uf": "PR",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2101",
+      "cfops_entrada": [
+        "2101"
+      ],
+      "cfops_supplier": [
+        "6101"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 7919.02,
+      "item_count": 6,
+      "data_entrada": "2026-06-26",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "195423",
+      "doc_model": "55",
+      "issue_date": "2026-06-16",
+      "counterparty_name": "Placas do Brasil S/A",
+      "counterparty_doc": "14792934000118",
+      "emit_uf": "ES",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2101",
+      "cfops_entrada": [
+        "2101"
+      ],
+      "cfops_supplier": [
+        "6101"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 25243.5,
+      "item_count": 3,
+      "data_entrada": "2026-06-22",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "195424",
+      "doc_model": "55",
+      "issue_date": "2026-06-16",
+      "counterparty_name": "Placas do Brasil S/A",
+      "counterparty_doc": "14792934000118",
+      "emit_uf": "ES",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2101",
+      "cfops_entrada": [
+        "2101"
+      ],
+      "cfops_supplier": [
+        "6101"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 106445.55,
+      "item_count": 6,
+      "data_entrada": "2026-06-22",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "6683",
+      "doc_model": "55",
+      "issue_date": "2026-06-16",
+      "counterparty_name": "METALSUL FERRAGENS E ACESSORIOS LTDA",
+      "counterparty_doc": "60199585000142",
+      "emit_uf": "SP",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "2102",
+      "cfops_entrada": [
+        "2102"
+      ],
+      "cfops_supplier": [
+        "6102"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 1386,
+      "item_count": 1,
+      "data_entrada": "2026-06-26",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "27880",
+      "doc_model": "55",
+      "issue_date": "2026-06-19",
+      "counterparty_name": "W AMORIM ALVES EIRELI",
+      "counterparty_doc": "33530773000139",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1102",
+      "cfops_entrada": [
+        "1102"
+      ],
+      "cfops_supplier": [
+        "5102"
+      ],
+      "destinacao": "CONSUMO",
+      "destinacoes": [
+        "CONSUMO"
+      ],
+      "total_value": 191.98,
+      "item_count": 1,
+      "data_entrada": "2026-06-19",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "476",
+      "doc_model": "55",
+      "issue_date": "2026-06-23",
+      "counterparty_name": "J FERNANDES JULIO DO NASCIMENTO EIRELI",
+      "counterparty_doc": "11557846000143",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1405",
+      "cfops_entrada": [
+        "1405"
+      ],
+      "cfops_supplier": [
+        "5405"
+      ],
+      "destinacao": "MANUTENÇÃO VEÍCULOS",
+      "destinacoes": [
+        "MANUTENÇÃO VEÍCULOS"
+      ],
+      "total_value": 217,
+      "item_count": 4,
+      "data_entrada": "2026-06-23",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "918",
+      "doc_model": "55",
+      "issue_date": "2026-06-26",
+      "counterparty_name": "PLANALTO PETROLEO BOLA LTDA",
+      "counterparty_doc": "04787075000549",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1656",
+      "cfops_entrada": [
+        "1656"
+      ],
+      "cfops_supplier": [
+        "5656"
+      ],
+      "destinacao": "COMBUSTÍVEL",
+      "destinacoes": [
+        "COMBUSTÍVEL"
+      ],
+      "total_value": 400,
+      "item_count": 1,
+      "data_entrada": "2026-06-26",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    },
+    {
+      "doc_number": "45387",
+      "doc_model": "55",
+      "issue_date": "2026-06-30",
+      "counterparty_name": "J G DAMASCENO E CIA LTDA",
+      "counterparty_doc": "09584467000109",
+      "emit_uf": "PI",
+      "dest_uf": null,
+      "doc_direction": "entrada",
+      "cfop": "1102",
+      "cfops_entrada": [
+        "1102"
+      ],
+      "cfops_supplier": [
+        "5102"
+      ],
+      "destinacao": "REVENDA",
+      "destinacoes": [
+        "REVENDA"
+      ],
+      "total_value": 2202.81,
+      "item_count": 4,
+      "data_entrada": "2026-06-30",
+      "icms_value": null,
+      "pis_value": null,
+      "cofins_value": null
+    }
+  ]
 }

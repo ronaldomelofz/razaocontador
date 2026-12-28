@@ -105,7 +105,8 @@ export function parseSiatEntrada(filePath) {
   const iProdVal = col('VLR PROD');
   const iCst = col('CST');
   const iDestinacao = col('DESTINACAO');
-  const iDataEntrada = col('DATA ENTRADA', 'DATA DE ENTRADA');
+  // nov/2026: SIAT passou a chamar a coluna de "DATA RECEBIMENTO"
+  const iDataEntrada = col('DATA ENTRADA', 'DATA DE ENTRADA', 'DATA RECEBIMENTO', 'DATA DE RECEBIMENTO');
 
   const items = [];
   for (let i = headerIdx + 1; i < rows.length; i++) {

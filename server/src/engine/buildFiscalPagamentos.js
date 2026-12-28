@@ -3,10 +3,12 @@
 // em extratos bancários e relatórios de operadoras (Cielo / Credishop).
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 import Database from 'better-sqlite3';
+import XLSX from 'xlsx';
 import { fileURLToPath } from 'node:url';
 import { dbPath, NETWORK_BASE, netlifyDataRoot } from '../config.js';
-import { collectXmlFilesForMonth } from './networkScanner.js';
+import { collectXmlFilesForMonth, dropCancelledXml } from './networkScanner.js';
 import { parseNFeXML } from '../parsers/xmlFiscal.js';
 
 const VALUE_TOL = 0.05;
@@ -57,15 +59,28 @@ export function loadCieloSales(monthRoot) {
   if (!cardRoot) return [];
   const cieloDir = path.join(monthRoot, cardRoot, 'CIELO');
   if (!fs.existsSync(cieloDir)) return [];
-  const csv = fs.readdirSync(cieloDir).find((f) => /Vendas_cielo.*\.csv$/i.test(f));
-  if (!csv) return [];
-  // Cielo costuma vir em Windows-1252; utf8 corrompe acentos (Débito → D�bito).
-  const raw = fs.readFileSync(path.join(cieloDir, csv), 'latin1');
-  const lines = raw.split(/\r?\n/);
-  let headerIdx = lines.findIndex((l) => /Data da venda/i.test(l) && /Forma de pagamento/i.test(l));
+  const files = fs.readdirSync(cieloDir);
+  const csv = files.find((f) => /Vendas_cielo.*\.csv$/i.test(f));
+  const xlsx = files.find((f) => /Vendas_cielo.*\.xlsx$/i.test(f));
+  let rows;
+  if (csv) {
+    // Cielo costuma vir em Windows-1252; utf8 corrompe acentos (Débito → D�bito).
+    const lines = fs.readFileSync(path.join(cieloDir, csv), 'latin1').split(/\r?\n/);
+    const header = lines.find((l) => /Data da venda/i.test(l) && /Forma de pagamento/i.test(l)) || '';
+    const sep = header.includes(';') ? ';' : ',';
+    rows = lines.map((l) => l.split(sep));
+  } else if (xlsx) {
+    // ago/2026: só veio XLSX (mesmas colunas do CSV)
+    const wb = XLSX.read(fs.readFileSync(path.join(cieloDir, xlsx)), { type: 'buffer' });
+    rows = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1, raw: true, defval: '' });
+  } else {
+    return [];
+  }
+  // Células separadas: o bloco "Filtros" do XLSX cita os mesmos nomes numa célula só
+  const headerIdx = rows.findIndex((r) => r.some((c) => /^\s*"?Data da venda"?\s*$/i.test(c))
+    && r.some((c) => /^\s*"?Forma de pagamento"?\s*$/i.test(c)));
   if (headerIdx < 0) return [];
-  const sep = lines[headerIdx].includes(';') ? ';' : ',';
-  const headers = lines[headerIdx].split(sep).map((h) => h.trim());
+  const headers = rows[headerIdx].map((h) => String(h).trim());
   const iDate = headers.findIndex((h) => /Data da venda/i.test(h));
   const iTime = headers.findIndex((h) => /Hora/i.test(h));
   const iForma = headers.findIndex((h) => /Forma de pagamento/i.test(h));
@@ -73,8 +88,8 @@ export function loadCieloSales(monthRoot) {
   const iVal = headers.findIndex((h) => /Valor bruto/i.test(h));
   const iStatus = headers.findIndex((h) => /Status/i.test(h));
   const out = [];
-  for (let i = headerIdx + 1; i < lines.length; i++) {
-    const cols = lines[i].split(sep);
+  for (let i = headerIdx + 1; i < rows.length; i++) {
+    const cols = rows[i];
     if (cols.length < 4) continue;
     const dmy = String(cols[iDate] || '').match(/(\d{2})\/(\d{2})\/(\d{4})/);
     if (!dmy) continue;
@@ -95,6 +110,18 @@ export function loadCieloSales(monthRoot) {
   return out;
 }
 
+function loadCredishopPdf(pdfPath) {
+  const script = path.join(path.dirname(fileURLToPath(import.meta.url)), '../scripts/parseCredishopVendas.py');
+  const r = spawnSync('python', [script, pdfPath], { encoding: 'utf8', windowsHide: true });
+  if (r.status !== 0) {
+    console.warn('⚠️  CrediShop PDF:', (r.stderr || r.error?.message || '').trim().slice(-300));
+    return [];
+  }
+  return JSON.parse(r.stdout).map((s) => ({
+    source: 'credishop', date: s.date, forma: `CrediShop ${s.forma}`, value: s.value, nsu: s.rv,
+  }));
+}
+
 /** Lê créditos Credishop (CSV simples) */
 export function loadCredishopSales(monthRoot) {
   const cardRoot = fs.readdirSync(monthRoot).find((d) => /OPERADORAS DE CART/i.test(d));
@@ -102,7 +129,11 @@ export function loadCredishopSales(monthRoot) {
   const dir = path.join(monthRoot, cardRoot, 'CREDSHOP');
   if (!fs.existsSync(dir)) return [];
   const csv = fs.readdirSync(dir).find((f) => /creditos-efetuar.*\.csv$/i.test(f));
-  if (!csv) return [];
+  if (!csv) {
+    // nov/2026: só veio o demonstrativo de vendas em PDF
+    const pdf = fs.readdirSync(dir).find((f) => /demonstrativo-vendas.*\.pdf$/i.test(f));
+    return pdf ? loadCredishopPdf(path.join(dir, pdf)) : [];
+  }
   const lines = fs.readFileSync(path.join(dir, csv), 'utf8').split(/\r?\n/).filter(Boolean);
   const out = [];
   for (const line of lines) {
@@ -151,19 +182,30 @@ function matchCardSale(payment, docDate, cardSales, used) {
   };
 }
 
-function matchBankPayment(payment, docDate, bankTxs, usedTx) {
+/** Algum nome (4+ letras) do cliente aparece no histórico do extrato? */
+function sharesName(customer, hay) {
+  const norm = (s) => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toUpperCase();
+  const words = new Set(norm(hay).split(/[^A-Z]+/));
+  return norm(customer).split(/[^A-Z]+/)
+    .some((w) => w.length >= 4 && !/^(LTDA|MOVEIS|COMERCIO|INDUSTRIA|SILVA|SANTOS|SOUSA)$/.test(w) && words.has(w));
+}
+
+function matchBankPayment(payment, docDate, bankTxs, usedTx, customer = null) {
   const code = String(payment.code).padStart(2, '0');
   const candidates = bankTxs.filter((tx) => {
     if (usedTx.has(tx.id)) return false;
+    if (!(tx.amount > 0)) return false; // venda só pode casar com entrada no banco
     if (!sameValue(tx.amount, payment.value)) return false;
     if (daysDiff(tx.tx_date, docDate) > 5) return false;
     const hay = `${tx.description || ''} ${tx.counterparty || ''}`.toUpperCase();
     if (isPixCode(code)) return /PIX/.test(hay);
-    if (isDepositCode(code)) return /DEP[OÓ]SITO|TED|DOC|TRANSFER/.test(hay);
+    // No sistema "Depósito bancário" inclui PIX recebido de cliente
+    if (isDepositCode(code)) return /DEP[OÓ]SITO|\bTED\b|\bDOC\b|TRANSFER|PIX/.test(hay) && !/CREDI ?SHOP|MADEPINUS|FALCAO/.test(hay);
     if (isCashCode(code)) return /SAQUE|ESP[EÉ]CIE|DINHEIRO|NUMERARIO/.test(hay);
     // cartão: concentrador / cielo / rede / credishop
     if (isCardCode(code)) return /CIELO|REDECARD|CRED[EI]?SHOP|CART[AÃ]O|8840|57563|H\s*II/.test(hay);
-    return true;
+    // Crédito loja, outros…: só com o nome do cliente no extrato (valor sozinho gera falso par)
+    return sharesName(customer, hay);
   });
   if (!candidates.length) return null;
   candidates.sort((a, b) => daysDiff(a.tx_date, docDate) - daysDiff(b.tx_date, docDate));
@@ -188,7 +230,7 @@ export function buildFiscalPagamentos(month) {
   const monthFolder = `${month.slice(5, 7)}-${month.slice(0, 4)}`;
   const root = path.join(NETWORK_BASE, monthFolder);
 
-  const xmlFiles = collectXmlFilesForMonth(month);
+  const { files: xmlFiles } = dropCancelledXml(collectXmlFilesForMonth(month));
   const docs = [];
   for (const file of xmlFiles) {
     try {
@@ -232,7 +274,7 @@ export function buildFiscalPagamentos(month) {
         match = matchCardSale(pay, doc.issue_date, cardSales, usedCard)
           || matchBankPayment(pay, doc.issue_date, bankTxs, usedTx);
       } else {
-        match = matchBankPayment(pay, doc.issue_date, bankTxs, usedTx)
+        match = matchBankPayment(pay, doc.issue_date, bankTxs, usedTx, doc.counterparty_name)
           || (isCardCode(pay.code) ? matchCardSale(pay, doc.issue_date, cardSales, usedCard) : null);
       }
       paymentRows.push({

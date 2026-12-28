@@ -164,7 +164,28 @@ export function collectXmlFilesForMonth(month) {
       }
     }
   }
-  return [...byPath.values()];
+  return dedupeXmlFiles([...byPath.values()]);
+}
+
+const xmlChave = (f) => f.name.match(/\d{44}/)?.[0] ?? null;
+const isCancelEvent = (f) => /[\\/]Cancelad[^\\/]*[\\/]/i.test(f.path) || /-can-/i.test(f.name);
+
+/** Remove a mesma nota repetida em exportações diferentes (chave de 44 dígitos). */
+export function dedupeXmlFiles(files) {
+  const seen = new Map();
+  for (const f of files) {
+    const chave = xmlChave(f);
+    const key = chave ? `${chave}|${isCancelEvent(f) ? 'canc' : 'doc'}` : f.path;
+    if (!seen.has(key)) seen.set(key, f);
+  }
+  return [...seen.values()];
+}
+
+/** Separa as notas válidas das canceladas (o XML original continua na pasta Autorizado). */
+export function dropCancelledXml(files) {
+  const cancelled = new Set(files.filter(isCancelEvent).map(xmlChave).filter(Boolean));
+  const valid = files.filter((f) => isCancelEvent(f) || !cancelled.has(xmlChave(f)));
+  return { files: valid, dropped: files.length - valid.length };
 }
 
 /** Lista competências MM-YYYY na pasta da contadora (ignora pastas -R). */
