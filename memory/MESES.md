@@ -33,7 +33,7 @@ Reprocessamento completo de 05–11 com o código corrigido: **28/12/2026**.
 - Transferências 57563-6 → 29660-2 usam `1.01.03.01.02.0003` nas duas pontas; a transitória zera nos dois meses.
 - Pagamento da fatura Inter (R$ 471,10) é `2.01.01.15.02.0001`, não movimentação do sócio.
 - Decisões do usuário (28/12): recebimentos Cielo em `1.01.03.01.02.0004` (conta criada no sistema; confirmar o código no Alterdata); SISDEB REDECARD R$ 49,00 em `4.02.02.01.03.0007`; MUNDO DIGITAL R$ 190,00 é certificado digital, em `4.02.01.01.05.0001`; cashback BB em `3.01.06.01.01.0002`.
-- Resultado **só local**: usuário pediu para não publicar por enquanto.
+- Publicado no Netlify em 28/12/2026 (commit `94f5274`, deploy `6b3279a4557f7dad761bdbe7`). Outubro e novembro com 0 pendências; comprovantes nov 51/51.
 - Documentos faltantes out: comprovantes Itaú (47), energia da matriz R$ 2.981,64 (26/10), fatura Virtex R$ 249,80 (16/10).
 - Documentos faltantes nov: data de recebimento de 8 NF no SIAT; notas de entrada digitalizadas (`11-2026-R/NOTAS DIVERSAS` só tem compras miúdas, não serve).
 - Recebida em 28/12 a NFCom Virtex nº 657138, R$ 249,80, vencimento 16/11/2026 (competência 10/2026).

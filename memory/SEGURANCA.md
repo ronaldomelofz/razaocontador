@@ -51,8 +51,8 @@ Local: `node scripts/ci-npm-audit.mjs`
 ## Riscos residuais (conhecidos)
 
 - `xlsx` (SheetJS) sem fix no npm público — só ficheiros UNC confiáveis; na allowlist CI
-- `vite`/`esbuild` (dev) — allowlist; upgrade major quando estável
-- `exceljs`→`uuid` / `express`→`qs` — allowlist até major seguro
+- `vite` 6.4.6 (28/12/2026) fecha o aviso crítico do servidor de desenvolvimento; a tela local não usa `--host`
+- `exceljs` 4.4.0 sem versão corrigida: `unzipper` e `uuid` ficam na allowlist. O npm só sugere voltar para `exceljs` 1.7.0
 - Basic Auth não é 2FA — senha forte + não partilhar
 - Ledger JSON versionado contém dados financeiros — acesso ao Git = acesso aos dados
 

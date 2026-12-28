@@ -6,9 +6,11 @@
 allowlist:
   # SheetJS no npm parou em 0.18.5; advisories pedem >=0.20.2 (não publicado no registry público)
   - "server|xlsx|high"
-  # exceljs puxa uuid vulnerável; downgrade exceljs é breaking
+  # exceljs 4.4.0 é a última versão publicada. O npm só oferece voltar para 1.7.0, o que quebra a exportação.
+  # uuid e unzipper entram só por ele. unzipper lê planilhas locais da pasta UNC, não arquivos enviados de fora.
   - "server|uuid|moderate"
-  - "server|exceljs|moderate"
+  - "server|exceljs|high"
+  - "server|unzipper|high"
   # qs via express@4 — upgrade express@5 é major; risco DoS limitado (API só localhost)
   - "server|qs|moderate"
   - "server|express|moderate"
